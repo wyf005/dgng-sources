@@ -38,3 +38,20 @@ jobs:
             git commit -m "chore: update sources $(date -u +%Y-%m-%dT%H:%MZ)"
             git push
           fi
+
+      - name: Notify DGNG-TV to sync
+        env:
+          SYNC_URL: ${{ secrets.DGNG_SYNC_URL }}
+        run: |
+          if [ -z "$SYNC_URL" ]; then
+            echo "未配置 DGNG_SYNC_URL，跳过通知"
+            exit 0
+          fi
+          # 等 Pages 重新部署出新版 sources.json
+          sleep 45
+          for i in 1 2 3; do
+            code=$(curl -sS -m 40 -o /tmp/sync.json -w '%{http_code}' "$SYNC_URL" || true)
+            echo "try $i -> HTTP $code: $(head -c 300 /tmp/sync.json 2>/dev/null)"
+            if [ "$code" = "200" ]; then break; fi
+            sleep 15
+          done
