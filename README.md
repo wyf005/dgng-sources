@@ -3,7 +3,7 @@
 **DGNG-TV 的采集源监控 + 订阅生成服务**：定时从公开社区清单抓取苹果 CMS 采集站 → 逐个探测可用性 → 输出一份订阅 JSON 和一个监控看板。
 
 - 纯 Node.js（20+，零第三方依赖）+ GitHub Actions + GitHub Pages，**不需要服务器**
-- 每 2 小时自动检测一次
+- 每周自动检测一次（周一 11:17 北京时间）
 - 输出：
   - `docs/sources.json` — 给 DGNG 后台填的订阅地址
   - `docs/index.html` — 监控看板（在线 / 禁搜 / 离线、延迟、最近在线时间）
@@ -24,7 +24,7 @@
    稍等 1–2 分钟，访问 `https://<你的用户名>.github.io/dgng-sources/` 查看看板。
 
 3. **开启 Actions 写入权限**：`Settings` → `Actions` → `General` → `Workflow permissions` 选 `Read and write permissions` → Save。
-   然后到 `Actions` → `Monitor sources` → `Run workflow` 手动跑一次（之后每 2 小时自动跑）。
+   然后到 `Actions` → `Monitor sources` → `Run workflow` 手动跑一次（之后每周一自动跑）。
 
 > 仓库刚推送时 `docs/data/health.json` 可能还是初始数据，手动跑一次后就是实时探测结果。
 

@@ -2,8 +2,8 @@ name: Monitor sources
 
 on:
   schedule:
-    # 每 2 小时一次（UTC 17 分，避开整点高峰）
-    - cron: '17 */2 * * *'
+    # 每周一次：周一 03:17 UTC（北京时间周一 11:17）
+    - cron: '17 3 * * 1'
   workflow_dispatch: {}
 
 permissions:
