@@ -1,0 +1,559 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>DGNG 源监控</title>
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 32 32%27%3E%3Ccircle cx=%2716%27 cy=%2716%27 r=%2713%27 fill=%27%233fb950%27/%3E%3C/svg%3E" />
+    <style>
+      :root {
+        --bg: #0e1116;
+        --panel: #161b22;
+        --panel-2: #1c232d;
+        --border: #2a3340;
+        --text: #e6e9ef;
+        --muted: #8b95a7;
+        --green: #3fb950;
+        --yellow: #d29922;
+        --red: #f85149;
+        --accent: #58a6ff;
+      }
+      * {
+        box-sizing: border-box;
+      }
+      html,
+      body {
+        margin: 0;
+        background: var(--bg);
+        color: var(--text);
+        font:
+          14px/1.5 -apple-system,
+          BlinkMacSystemFont,
+          'Segoe UI',
+          'PingFang SC',
+          'Hiragino Sans GB',
+          'Microsoft YaHei',
+          sans-serif;
+      }
+      main {
+        max-width: 1080px;
+        margin: 0 auto;
+        padding: 22px 18px 48px;
+      }
+      header {
+        display: flex;
+        align-items: flex-end;
+        justify-content: space-between;
+        gap: 12px;
+        flex-wrap: wrap;
+      }
+      h1 {
+        margin: 0;
+        font-size: 20px;
+        font-weight: 700;
+        letter-spacing: 0.3px;
+      }
+      .sub {
+        margin: 4px 0 0;
+        color: var(--muted);
+        font-size: 12px;
+      }
+      .updated {
+        color: var(--muted);
+        font-size: 12px;
+        white-space: nowrap;
+      }
+      .stats {
+        display: grid;
+        grid-template-columns: repeat(5, minmax(0, 1fr));
+        gap: 8px;
+        margin: 16px 0 12px;
+      }
+      .stat {
+        background: var(--panel);
+        border: 1px solid var(--border);
+        border-radius: 8px;
+        padding: 9px 11px;
+      }
+      .stat b {
+        display: block;
+        font-size: 20px;
+        line-height: 1.2;
+        font-variant-numeric: tabular-nums;
+      }
+      .stat span {
+        color: var(--muted);
+        font-size: 11px;
+      }
+      .stat.online b {
+        color: var(--green);
+      }
+      .stat.nosearch b {
+        color: var(--yellow);
+      }
+      .stat.offline b {
+        color: var(--red);
+      }
+      .sub-box {
+        background: var(--panel);
+        border: 1px solid var(--border);
+        border-radius: 8px;
+        padding: 10px 12px;
+        margin-bottom: 12px;
+      }
+      .sub-box label {
+        color: var(--muted);
+        font-size: 11px;
+      }
+      .sub-row {
+        display: flex;
+        align-items: center;
+        gap: 8px;
+        margin-top: 4px;
+      }
+      .sub-row code {
+        flex: 1;
+        min-width: 0;
+        overflow: hidden;
+        text-overflow: ellipsis;
+        white-space: nowrap;
+        background: var(--panel-2);
+        border: 1px solid var(--border);
+        border-radius: 5px;
+        padding: 5px 8px;
+        font-size: 12px;
+        color: var(--accent);
+      }
+      button,
+      .sub-row a {
+        cursor: pointer;
+        border: 1px solid var(--border);
+        background: var(--panel-2);
+        color: var(--text);
+        border-radius: 5px;
+        padding: 5px 10px;
+        font-size: 12px;
+        text-decoration: none;
+        white-space: nowrap;
+      }
+      button:hover,
+      .sub-row a:hover {
+        border-color: var(--accent);
+      }
+      .hint {
+        margin: 6px 0 0;
+        color: var(--muted);
+        font-size: 11px;
+      }
+      .toolbar {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 10px;
+        flex-wrap: wrap;
+        margin: 14px 0 8px;
+      }
+      .tabs {
+        display: flex;
+        gap: 4px;
+        flex-wrap: wrap;
+      }
+      .tabs button {
+        padding: 4px 10px;
+        font-size: 12px;
+      }
+      .tabs button.active {
+        background: var(--accent);
+        border-color: var(--accent);
+        color: #06101f;
+        font-weight: 600;
+      }
+      #q {
+        background: var(--panel);
+        border: 1px solid var(--border);
+        color: var(--text);
+        border-radius: 6px;
+        padding: 6px 10px;
+        font-size: 13px;
+        width: 220px;
+        outline: none;
+      }
+      #q:focus {
+        border-color: var(--accent);
+      }
+      .table-wrap {
+        border: 1px solid var(--border);
+        border-radius: 8px;
+        overflow: auto;
+        background: var(--panel);
+      }
+      table {
+        width: 100%;
+        border-collapse: collapse;
+        font-size: 13px;
+      }
+      th,
+      td {
+        padding: 7px 10px;
+        text-align: left;
+        border-bottom: 1px solid var(--border);
+        white-space: nowrap;
+      }
+      th {
+        position: sticky;
+        top: 0;
+        background: var(--panel-2);
+        color: var(--muted);
+        font-weight: 500;
+        font-size: 11px;
+        letter-spacing: 0.4px;
+      }
+      tr:last-child td {
+        border-bottom: none;
+      }
+      tbody tr:hover {
+        background: rgba(88, 166, 255, 0.06);
+      }
+      .dot {
+        display: inline-block;
+        width: 8px;
+        height: 8px;
+        border-radius: 50%;
+        margin-right: 6px;
+        vertical-align: 1px;
+      }
+      .dot.online {
+        background: var(--green);
+      }
+      .dot.nosearch {
+        background: var(--yellow);
+      }
+      .dot.offline {
+        background: var(--red);
+      }
+      .st-online {
+        color: var(--green);
+      }
+      .st-nosearch {
+        color: var(--yellow);
+      }
+      .st-offline {
+        color: var(--red);
+      }
+      .tag {
+        display: inline-block;
+        margin-left: 6px;
+        padding: 0 5px;
+        border-radius: 4px;
+        font-size: 10px;
+        color: var(--accent);
+        border: 1px solid rgba(88, 166, 255, 0.45);
+        vertical-align: 1px;
+      }
+      td.mono {
+        font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+        font-size: 12px;
+        color: var(--muted);
+      }
+      td.api {
+        max-width: 300px;
+        overflow: hidden;
+        text-overflow: ellipsis;
+      }
+      td.api a {
+        color: var(--accent);
+        text-decoration: none;
+        font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+        font-size: 12px;
+      }
+      td.api a:hover {
+        text-decoration: underline;
+      }
+      .foot {
+        color: var(--muted);
+        font-size: 11px;
+        margin-top: 10px;
+      }
+      .empty {
+        padding: 26px;
+        text-align: center;
+        color: var(--muted);
+      }
+      @media (max-width: 640px) {
+        .stats {
+          grid-template-columns: repeat(3, minmax(0, 1fr));
+        }
+        #q {
+          width: 100%;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <main>
+      <header>
+        <div>
+          <h1>DGNG 源监控</h1>
+          <p class="sub">采集站可用性自动探测 · GitHub Actions 每 2 小时更新</p>
+        </div>
+        <div class="updated" id="updated">加载中…</div>
+      </header>
+
+      <section class="stats">
+        <div class="stat online"><b id="st-online">–</b><span>在线可搜</span></div>
+        <div class="stat nosearch"><b id="st-nosearch">–</b><span>禁搜但存活</span></div>
+        <div class="stat offline"><b id="st-offline">–</b><span>离线</span></div>
+        <div class="stat"><b id="st-total">–</b><span>候选总数</span></div>
+        <div class="stat"><b id="st-sub">–</b><span>已进订阅</span></div>
+      </section>
+
+      <section class="sub-box">
+        <label>DGNG 订阅地址</label>
+        <div class="sub-row">
+          <code id="sub-url">…</code>
+          <button id="copy" type="button">复制</button>
+          <a id="sub-open" target="_blank" rel="noopener">查看 JSON</a>
+        </div>
+        <p class="hint">
+          填入 DGNG 后台源订阅处即可自动同步。仅收录「在线可搜」的源，按延迟优先（已订阅源有保留加权），最多 24 个。
+        </p>
+      </section>
+
+      <section class="toolbar">
+        <div class="tabs" id="tabs">
+          <button type="button" data-filter="all" class="active">全部</button>
+          <button type="button" data-filter="subscribed">已订阅</button>
+          <button type="button" data-filter="online">在线</button>
+          <button type="button" data-filter="nosearch">禁搜</button>
+          <button type="button" data-filter="offline">离线</button>
+        </div>
+        <input id="q" type="search" placeholder="搜名称 / key / API" autocomplete="off" />
+      </section>
+
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>状态</th>
+              <th>名称</th>
+              <th>key</th>
+              <th>延迟</th>
+              <th>连败</th>
+              <th>最近在线</th>
+              <th>API</th>
+            </tr>
+          </thead>
+          <tbody id="rows">
+            <tr><td colspan="7" class="empty">加载中…</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="foot">
+        探测方式：请求 <code>?ac=videolist&amp;wd=三体&amp;pg=1</code>，HTTP 200 且返回列表含 m3u8 判定为在线；只返回列表文件不可搜的标为「禁搜」。链接与名称来自公开社区清单与本仓库 candidates.json。
+      </p>
+    </main>
+
+    <script>
+      (function () {
+        var STATUS_TEXT = { online: '在线', nosearch: '禁搜', offline: '离线' };
+        var data = null;
+        var filter = 'all';
+        var keyword = '';
+
+        var $ = function (id) {
+          return document.getElementById(id);
+        };
+
+        function fmtTime(iso) {
+          if (!iso) return '—';
+          var diff = Date.now() - new Date(iso).getTime();
+          if (diff < 0) diff = 0;
+          var m = Math.floor(diff / 60000);
+          if (m < 1) return '刚刚';
+          if (m < 60) return m + ' 分钟前';
+          var h = Math.floor(m / 60);
+          if (h < 24) return h + ' 小时前';
+          return Math.floor(h / 24) + ' 天前';
+        }
+
+        function fmtDate(iso) {
+          try {
+            return new Date(iso).toLocaleString('zh-CN', { hour12: false });
+          } catch (e) {
+            return iso || '';
+          }
+        }
+
+        function shortApi(api) {
+          try {
+            var u = new URL(api);
+            return u.host + u.pathname;
+          } catch (e) {
+            return api;
+          }
+        }
+
+        function matches(s) {
+          if (filter === 'subscribed' && !s.subscribed) return false;
+          if (filter !== 'all' && filter !== 'subscribed' && s.status !== filter) return false;
+          if (keyword) {
+            var kw = keyword.toLowerCase();
+            if (
+              (s.name || '').toLowerCase().indexOf(kw) === -1 &&
+              (s.key || '').toLowerCase().indexOf(kw) === -1 &&
+              (s.api || '').toLowerCase().indexOf(kw) === -1
+            )
+              return false;
+          }
+          return true;
+        }
+
+        function td(text, cls) {
+          var el = document.createElement('td');
+          if (cls) el.className = cls;
+          if (text !== undefined && text !== null) el.textContent = text;
+          return el;
+        }
+
+        function render() {
+          if (!data) return;
+          var tb = $('rows');
+          tb.textContent = '';
+          var list = (data.sources || []).filter(matches);
+          if (!list.length) {
+            var tr0 = document.createElement('tr');
+            var c = td('没有匹配的源', 'empty');
+            c.colSpan = 7;
+            tr0.appendChild(c);
+            tb.appendChild(tr0);
+            return;
+          }
+          list.forEach(function (s) {
+            var tr = document.createElement('tr');
+            // 状态
+            var st = document.createElement('td');
+            var dot = document.createElement('span');
+            dot.className = 'dot ' + s.status;
+            st.appendChild(dot);
+            var stTxt = document.createElement('span');
+            stTxt.className = 'st-' + s.status;
+            stTxt.textContent = STATUS_TEXT[s.status] || s.status;
+            st.appendChild(stTxt);
+            if (s.error) st.title = s.error;
+            tr.appendChild(st);
+            // 名称
+            var nameTd = td(s.name);
+            if (s.subscribed) {
+              var tag = document.createElement('span');
+              tag.className = 'tag';
+              tag.textContent = '订阅';
+              nameTd.appendChild(tag);
+            }
+            tr.appendChild(nameTd);
+            // key
+            tr.appendChild(td(s.key, 'mono'));
+            // 延迟
+            tr.appendChild(td(s.latencyMs != null ? s.latencyMs + ' ms' : '—', 'mono'));
+            // 连败
+            tr.appendChild(td(s.failStreak != null ? String(s.failStreak) : '—', 'mono'));
+            // 最近在线
+            var last = td(fmtTime(s.lastOkAt), 'mono');
+            if (s.lastOkAt) last.title = fmtDate(s.lastOkAt);
+            tr.appendChild(last);
+            // API
+            var apiTd = document.createElement('td');
+            apiTd.className = 'api';
+            var a = document.createElement('a');
+            a.href = s.api;
+            a.target = '_blank';
+            a.rel = 'noopener noreferrer';
+            a.textContent = shortApi(s.api);
+            a.title = s.api;
+            apiTd.appendChild(a);
+            tr.appendChild(apiTd);
+            tb.appendChild(tr);
+          });
+        }
+
+        function renderSummary() {
+          if (!data) return;
+          var st = data.stats || {};
+          $('st-online').textContent = st.online != null ? st.online : '–';
+          $('st-nosearch').textContent = st.nosearch != null ? st.nosearch : '–';
+          $('st-offline').textContent = st.offline != null ? st.offline : '–';
+          $('st-total').textContent = st.total != null ? st.total : '–';
+          $('st-sub').textContent = (data.subscribed || []).length;
+          $('updated').textContent = data.updatedAt ? '更新于 ' + fmtDate(data.updatedAt) : '';
+        }
+
+        function initSubUrl() {
+          try {
+            var u = new URL('sources.json', location.href).href;
+            $('sub-url').textContent = u;
+            $('sub-open').href = u;
+          } catch (e) {
+            $('sub-url').textContent = 'sources.json';
+          }
+        }
+
+        $('copy').addEventListener('click', function () {
+          var txt = $('sub-url').textContent;
+          var btn = $('copy');
+          function done(ok) {
+            btn.textContent = ok ? '已复制' : '复制失败';
+            setTimeout(function () {
+              btn.textContent = '复制';
+            }, 1500);
+          }
+          if (navigator.clipboard && navigator.clipboard.writeText) {
+            navigator.clipboard.writeText(txt).then(
+              function () {
+                done(true);
+              },
+              function () {
+                done(false);
+              }
+            );
+          } else {
+            done(false);
+          }
+        });
+
+        $('tabs').addEventListener('click', function (e) {
+          var b = e.target.closest('button[data-filter]');
+          if (!b) return;
+          filter = b.getAttribute('data-filter');
+          Array.prototype.forEach.call($('tabs').children, function (x) {
+            x.classList.toggle('active', x === b);
+          });
+          render();
+        });
+
+        $('q').addEventListener('input', function (e) {
+          keyword = e.target.value.trim();
+          render();
+        });
+
+        initSubUrl();
+
+        fetch('./data/health.json?t=' + Date.now(), { cache: 'no-store' })
+          .then(function (r) {
+            if (!r.ok) throw new Error('HTTP ' + r.status);
+            return r.json();
+          })
+          .then(function (d) {
+            data = d;
+            renderSummary();
+            render();
+          })
+          .catch(function (e) {
+            $('rows').innerHTML =
+              '<tr><td colspan="7" class="empty">加载失败：' +
+              String(e.message || e) +
+              '（请确认已开启 GitHub Pages）</td></tr>';
+            $('updated').textContent = '加载失败';
+          });
+      })();
+    </script>
+  </body>
+</html>

@@ -1,0 +1,180 @@
+{
+  "version": 1,
+  "updatedAt": "2026-12-21T08:11:22.331Z",
+  "stats": {
+    "total": 86,
+    "online": 27,
+    "nosearch": 2,
+    "offline": 57
+  },
+  "sources": [
+    {
+      "key": "zy360",
+      "name": "360资源",
+      "api": "https://360zy.com/api.php/provide/vod",
+      "detail": "https://360zy.com",
+      "latencyMs": 560
+    },
+    {
+      "key": "wujinapi",
+      "name": "无尽",
+      "api": "https://api.wujinapi.com/api.php/provide/vod",
+      "detail": "https://api.wujinapi.com",
+      "latencyMs": 734
+    },
+    {
+      "key": "dyttzy5",
+      "name": "天堂 弹幕",
+      "api": "http://dyttzy5.tv/api.php/provide/vod",
+      "detail": "http://dyttzy5.tv",
+      "latencyMs": 902
+    },
+    {
+      "key": "hgyx",
+      "name": "HG 资源",
+      "api": "https://hong.hgyx.vip/api.php/provide/vod",
+      "detail": "https://hong.hgyx.vip",
+      "latencyMs": 694
+    },
+    {
+      "key": "juliang",
+      "name": "巨量资源",
+      "api": "https://api.juliang.live/api/provide/vod",
+      "detail": "https://api.juliang.live",
+      "latencyMs": 981
+    },
+    {
+      "key": "jyzy",
+      "name": "金鹰",
+      "api": "https://jyzyapi.com/api.php/provide/vod",
+      "detail": "https://jyzyapi.com",
+      "latencyMs": 740
+    },
+    {
+      "key": "hongniu",
+      "name": "红牛",
+      "api": "https://www.hongniuzy3.com/api.php/provide/vod",
+      "detail": "https://www.hongniuzy3.com",
+      "latencyMs": 1063
+    },
+    {
+      "key": "ffzy2",
+      "name": "非凡备用",
+      "api": "https://api.ffzyapi.com/api.php/provide/vod",
+      "detail": "https://api.ffzyapi.com",
+      "latencyMs": 1096
+    },
+    {
+      "key": "subocj",
+      "name": "速播 资源",
+      "api": "https://subocj.com/api.php/provide/vod",
+      "detail": "https://subocj.com",
+      "latencyMs": 894
+    },
+    {
+      "key": "dyttcj",
+      "name": "天堂 资源",
+      "api": "https://api.dyttcj.com/api.php/provide/vod",
+      "detail": "https://api.dyttcj.com",
+      "latencyMs": 1172
+    },
+    {
+      "key": "zuidazy",
+      "name": "最大资源站",
+      "api": "http://zuidazy.me/api.php/provide/vod",
+      "detail": "http://zuidazy.me",
+      "latencyMs": 926
+    },
+    {
+      "key": "bdzy",
+      "name": "百度云资源站",
+      "api": "https://api.apibdzy.com/api.php/provide/vod",
+      "detail": "https://api.apibdzy.com",
+      "latencyMs": 1249
+    },
+    {
+      "key": "mdzy",
+      "name": "魔都资源",
+      "api": "https://www.mdzyapi.com/api.php/provide/vod",
+      "detail": "https://www.mdzyapi.com",
+      "latencyMs": 1092
+    },
+    {
+      "key": "jyzy2",
+      "name": "金鹰点播",
+      "api": "https://jinyingzy.com/api.php/provide/vod",
+      "detail": "https://jinyingzy.com",
+      "latencyMs": 1448
+    },
+    {
+      "key": "hhzyapi",
+      "name": "豪华资源",
+      "api": "https://hhzyapi.com/api.php/provide/vod",
+      "detail": "https://hhzyapi.com",
+      "latencyMs": 1227
+    },
+    {
+      "key": "zuidapi",
+      "name": "最大资源",
+      "api": "https://api.zuidapi.com/api.php/provide/vod",
+      "detail": "https://api.zuidapi.com",
+      "latencyMs": 1529
+    },
+    {
+      "key": "lzizy8",
+      "name": "量子 二号",
+      "api": "https://lzizy8.com/api.php/provide/vod",
+      "detail": "https://lzizy8.com",
+      "latencyMs": 1634
+    },
+    {
+      "key": "uku",
+      "name": "U酷",
+      "api": "https://api.ukuapi88.com/api.php/provide/vod",
+      "detail": "https://api.ukuapi88.com",
+      "latencyMs": 1691
+    },
+    {
+      "key": "jjzyapi",
+      "name": "巨量 资源",
+      "api": "http://caiji.jjzyapi.com/api.php/provide/vod",
+      "detail": "http://caiji.jjzyapi.com",
+      "latencyMs": 1770
+    },
+    {
+      "key": "jisuziyuan",
+      "name": "极速 二号",
+      "api": "http://www.jisuziyuan.com/api.php/provide/vod",
+      "detail": "http://www.jisuziyuan.com",
+      "latencyMs": 2102
+    },
+    {
+      "key": "jipinvip1",
+      "name": "新极品资源站",
+      "api": "https://jipinvip1.com/api.php/provide/vod",
+      "detail": "https://jipinvip1.com",
+      "latencyMs": 2046
+    },
+    {
+      "key": "huyaapi",
+      "name": "虎牙资源",
+      "api": "https://www.huyaapi.com/api.php/provide/vod",
+      "detail": "https://www.huyaapi.com",
+      "latencyMs": 2954
+    },
+    {
+      "key": "hongniuzy22",
+      "name": "红牛资源站",
+      "api": "http://hongniuzy2.com/api.php/provide/vod",
+      "detail": "http://hongniuzy2.com",
+      "latencyMs": 2985
+    },
+    {
+      "key": "haohuazy",
+      "name": "豪华资源站",
+      "api": "https://haohuazy.com/api.php/provide/vod",
+      "detail": "https://haohuazy.com",
+      "latencyMs": 3874
+    }
+  ]
+}
