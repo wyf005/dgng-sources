@@ -30,7 +30,7 @@ export const SPORTS_TYPE_NAME_TO_KEY = {
 export const SPORTS_TYPE_NAMES = Object.keys(SPORTS_TYPE_NAME_TO_KEY);
 
 /** 发现体育分类用的关键词（命中即能反查该分类的 type_id） */
-export const SPORTS_DISCOVERY_KEYWORDS = ['足球', '篮球', '体育赛事', '台球'];
+export const SPORTS_DISCOVERY_KEYWORDS = ['足球', '篮球', '台球'];
 
 const DEFAULT_TIMEOUT_MS = 9000;
 
