@@ -13,21 +13,51 @@
       "name": "金鹰 资源",
       "api": "https://jyzyapi.com/provide/vod",
       "detail": "https://jyzyapi.com",
-      "latencyMs": 101
+      "latencyMs": 101,
+      "sportsTypes": [
+        {
+          "name": "足球",
+          "id": 32
+        },
+        {
+          "name": "篮球",
+          "id": 33
+        }
+      ]
     },
     {
       "key": "huyaapi",
       "name": "虎牙资源",
       "api": "https://www.huyaapi.com/api.php/provide/vod",
       "detail": "https://www.huyaapi.com",
-      "latencyMs": 163
+      "latencyMs": 163,
+      "sportsTypes": [
+        {
+          "name": "足球",
+          "id": 32
+        },
+        {
+          "name": "篮球",
+          "id": 33
+        }
+      ]
     },
     {
       "key": "guangsu",
       "name": "光速",
       "api": "https://api.guangsuapi.com/api.php/provide/vod",
       "detail": "https://api.guangsuapi.com",
-      "latencyMs": 212
+      "latencyMs": 212,
+      "sportsTypes": [
+        {
+          "name": "足球",
+          "id": 33
+        },
+        {
+          "name": "篮球",
+          "id": 34
+        }
+      ]
     },
     {
       "key": "jszyapi",
@@ -48,7 +78,17 @@
       "name": "红牛",
       "api": "https://www.hongniuzy3.com/api.php/provide/vod",
       "detail": "https://www.hongniuzy3.com",
-      "latencyMs": 249
+      "latencyMs": 249,
+      "sportsTypes": [
+        {
+          "name": "足球",
+          "id": 32
+        },
+        {
+          "name": "篮球",
+          "id": 33
+        }
+      ]
     },
     {
       "key": "slapibf",
@@ -62,7 +102,17 @@
       "name": "极速 二号",
       "api": "http://www.jisuziyuan.com/api.php/provide/vod",
       "detail": "http://www.jisuziyuan.com",
-      "latencyMs": 294
+      "latencyMs": 294,
+      "sportsTypes": [
+        {
+          "name": "足球",
+          "id": 40
+        },
+        {
+          "name": "篮球",
+          "id": 41
+        }
+      ]
     },
     {
       "key": "wujinapi",
@@ -90,7 +140,17 @@
       "name": "豪华资源",
       "api": "https://hhzyapi.com/api.php/provide/vod",
       "detail": "https://hhzyapi.com",
-      "latencyMs": 353
+      "latencyMs": 353,
+      "sportsTypes": [
+        {
+          "name": "足球",
+          "id": 41
+        },
+        {
+          "name": "篮球",
+          "id": 42
+        }
+      ]
     },
     {
       "key": "uku",
@@ -118,7 +178,17 @@
       "name": "虎牙 资源",
       "api": "https://huyazy.net/api.php/provide/vod",
       "detail": "https://huyazy.net",
-      "latencyMs": 486
+      "latencyMs": 486,
+      "sportsTypes": [
+        {
+          "name": "足球",
+          "id": 32
+        },
+        {
+          "name": "篮球",
+          "id": 33
+        }
+      ]
     },
     {
       "key": "wujinapi2",
