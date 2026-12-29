@@ -12,6 +12,8 @@ import { existsSync } from 'node:fs';
 import { dirname, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
 
+import { discoverSportsTypes } from './sports-types.mjs';
+
 const ROOT = resolve(dirname(fileURLToPath(import.meta.url)), '..');
 const P = (...p) => resolve(ROOT, ...p);
 
@@ -495,6 +497,32 @@ async function main() {
     offline: results.filter((r) => r.status === 'offline').length,
   };
 
+  // 体育分类编号发现（只对收录进订阅的源做，编号会随源站调整变化）
+  const sportsTypesMap = new Map();
+  {
+    let cursor = 0;
+    const worker = async () => {
+      while (cursor < picked.length) {
+        const source = picked[cursor++];
+        try {
+          const types = await discoverSportsTypes(source.api, { request });
+          sportsTypesMap.set(source.key, types);
+          if (types.length) {
+            log(
+              `体育分类 ${source.key}: ${types
+                .map((t) => `${t.name}=${t.id}`)
+                .join(', ')}`
+            );
+          }
+        } catch (e) {
+          sportsTypesMap.set(source.key, []);
+          log(`体育分类 ${source.key}: 探测失败 ${e?.message || e}`);
+        }
+      }
+    };
+    await Promise.all(Array.from({ length: 4 }, () => worker()));
+  }
+
   // docs/sources.json（DGNG 订阅）
   const subscription = {
     version: 1,
@@ -506,6 +534,9 @@ async function main() {
       api: r.api,
       ...(r.detail ? { detail: r.detail } : {}),
       latencyMs: r.latencyMs,
+      ...(sportsTypesMap.get(r.key)?.length
+        ? { sportsTypes: sportsTypesMap.get(r.key) }
+        : {}),
     })),
   };
 
