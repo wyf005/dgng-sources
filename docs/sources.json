@@ -1,19 +1,26 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-28T11:26:50.014Z",
+  "updatedAt": "2026-12-31T10:57:41.818Z",
   "stats": {
-    "total": 85,
-    "online": 52,
+    "total": 78,
+    "online": 46,
     "nosearch": 5,
-    "offline": 28
+    "offline": 27
   },
   "sources": [
     {
+      "key": "dyttzyapi2",
+      "name": "天堂 采集",
+      "api": "http://caiji.dyttzyapi.com/api.php/provide/vod/at/m3u8",
+      "detail": "http://caiji.dyttzyapi.com",
+      "latencyMs": 76
+    },
+    {
       "key": "jyzyapi2",
-      "name": "金鹰 资源",
+      "name": "金鹰资源站",
       "api": "https://jyzyapi.com/provide/vod",
       "detail": "https://jyzyapi.com",
-      "latencyMs": 101,
+      "latencyMs": 106,
       "sportsTypes": [
         {
           "name": "足球",
@@ -24,85 +31,24 @@
           "id": 33
         },
         {
-          "name": "台球",
-          "id": 34
-        },
-        {
           "name": "其他赛事",
           "id": 35
         }
       ]
-    },
-    {
-      "key": "huyaapi",
-      "name": "虎牙资源",
-      "api": "https://www.huyaapi.com/api.php/provide/vod",
-      "detail": "https://www.huyaapi.com",
-      "latencyMs": 163,
-      "sportsTypes": [
-        {
-          "name": "足球",
-          "id": 32
-        },
-        {
-          "name": "篮球",
-          "id": 33
-        },
-        {
-          "name": "台球",
-          "id": 34
-        },
-        {
-          "name": "其他赛事",
-          "id": 35
-        }
-      ]
-    },
-    {
-      "key": "guangsu",
-      "name": "光速",
-      "api": "https://api.guangsuapi.com/api.php/provide/vod",
-      "detail": "https://api.guangsuapi.com",
-      "latencyMs": 212,
-      "sportsTypes": [
-        {
-          "name": "足球",
-          "id": 33
-        },
-        {
-          "name": "篮球",
-          "id": 34
-        },
-        {
-          "name": "台球",
-          "id": 35
-        },
-        {
-          "name": "其他赛事",
-          "id": 36
-        }
-      ]
-    },
-    {
-      "key": "jszyapi",
-      "name": "极速资源",
-      "api": "https://jszyapi.com/api.php/provide/vod",
-      "detail": "https://jszyapi.com",
-      "latencyMs": 232
     },
     {
       "key": "ffzy5",
       "name": "非凡资源站",
       "api": "https://ffzy5.tv/api.php/provide/vod",
       "detail": "https://ffzy5.tv",
-      "latencyMs": 235
+      "latencyMs": 190
     },
     {
-      "key": "hongniu",
-      "name": "红牛",
-      "api": "https://www.hongniuzy3.com/api.php/provide/vod",
-      "detail": "https://www.hongniuzy3.com",
-      "latencyMs": 249,
+      "key": "hongniuzy2",
+      "name": "红牛资源",
+      "api": "https://www.hongniuzy2.com/api.php/provide/vod",
+      "detail": "https://www.hongniuzy2.com",
+      "latencyMs": 255,
       "sportsTypes": [
         {
           "name": "足球",
@@ -111,10 +57,6 @@
         {
           "name": "篮球",
           "id": 33
-        },
-        {
-          "name": "台球",
-          "id": 34
         },
         {
           "name": "其他赛事",
@@ -127,14 +69,14 @@
       "name": "森林资源站",
       "api": "https://slapibf.com/api.php/provide/vod",
       "detail": "https://slapibf.com",
-      "latencyMs": 286
+      "latencyMs": 267
     },
     {
-      "key": "jisuziyuan",
-      "name": "极速 二号",
-      "api": "http://www.jisuziyuan.com/api.php/provide/vod",
-      "detail": "http://www.jisuziyuan.com",
-      "latencyMs": 294,
+      "key": "jszyapi",
+      "name": "极速资源",
+      "api": "https://jszyapi.com/api.php/provide/vod",
+      "detail": "https://jszyapi.com",
+      "latencyMs": 272,
       "sportsTypes": [
         {
           "name": "足球",
@@ -145,42 +87,37 @@
           "id": 41
         },
         {
-          "name": "台球",
-          "id": 42
-        },
-        {
           "name": "其他赛事",
           "id": 43
         }
       ]
     },
     {
-      "key": "wujinapi",
-      "name": "无尽",
-      "api": "https://api.wujinapi.com/api.php/provide/vod",
-      "detail": "https://api.wujinapi.com",
-      "latencyMs": 302
-    },
-    {
       "key": "155api",
       "name": "155资源站",
       "api": "https://155api.com/api.php/provide/vod",
       "detail": "https://155api.com",
-      "latencyMs": 304
+      "latencyMs": 282
     },
     {
-      "key": "dyttzyapi2",
-      "name": "天堂 采集",
-      "api": "http://caiji.dyttzyapi.com/api.php/provide/vod/at/m3u8",
-      "detail": "http://caiji.dyttzyapi.com",
-      "latencyMs": 73
+      "key": "wujinapi",
+      "name": "无尽",
+      "api": "https://api.wujinapi.com/api.php/provide/vod",
+      "detail": "https://api.wujinapi.com",
+      "latencyMs": 345,
+      "sportsTypes": [
+        {
+          "name": "篮球",
+          "id": 39
+        }
+      ]
     },
     {
       "key": "hhzyapi",
       "name": "豪华资源",
       "api": "https://hhzyapi.com/api.php/provide/vod",
       "detail": "https://hhzyapi.com",
-      "latencyMs": 353,
+      "latencyMs": 355,
       "sportsTypes": [
         {
           "name": "足球",
@@ -191,42 +128,17 @@
           "id": 42
         },
         {
-          "name": "台球",
-          "id": 43
-        },
-        {
           "name": "其他赛事",
           "id": 44
         }
       ]
     },
     {
-      "key": "uku",
-      "name": "U酷",
-      "api": "https://api.ukuapi88.com/api.php/provide/vod",
-      "detail": "https://api.ukuapi88.com",
-      "latencyMs": 374
-    },
-    {
-      "key": "dyttcj",
-      "name": "天堂 资源",
-      "api": "https://api.dyttcj.com/api.php/provide/vod",
-      "detail": "https://api.dyttcj.com",
-      "latencyMs": 385
-    },
-    {
-      "key": "ukuapi",
-      "name": "U酷资源",
-      "api": "https://api.ukuapi.com/api.php/provide/vod",
-      "detail": "https://api.ukuapi.com",
-      "latencyMs": 411
-    },
-    {
       "key": "huyazy",
-      "name": "虎牙 资源",
+      "name": "虎牙资源站",
       "api": "https://huyazy.net/api.php/provide/vod",
       "detail": "https://huyazy.net",
-      "latencyMs": 486,
+      "latencyMs": 406,
       "sportsTypes": [
         {
           "name": "足球",
@@ -237,8 +149,59 @@
           "id": 33
         },
         {
-          "name": "台球",
-          "id": 34
+          "name": "其他赛事",
+          "id": 35
+        }
+      ]
+    },
+    {
+      "key": "uku",
+      "name": "U酷",
+      "api": "https://api.ukuapi88.com/api.php/provide/vod",
+      "detail": "https://api.ukuapi88.com",
+      "latencyMs": 408
+    },
+    {
+      "key": "ukuapi",
+      "name": "U酷资源",
+      "api": "https://api.ukuapi.com/api.php/provide/vod",
+      "detail": "https://api.ukuapi.com",
+      "latencyMs": 448
+    },
+    {
+      "key": "zuidazy",
+      "name": "最大资源站",
+      "api": "http://zuidazy.me/api.php/provide/vod",
+      "detail": "http://zuidazy.me",
+      "latencyMs": 455,
+      "sportsTypes": [
+        {
+          "name": "足球",
+          "id": 50
+        }
+      ]
+    },
+    {
+      "key": "xiaojizy",
+      "name": "小鸡资源站",
+      "api": "https://api.xiaojizy.live/provide/vod",
+      "detail": "https://api.xiaojizy.live",
+      "latencyMs": 220
+    },
+    {
+      "key": "hongniu",
+      "name": "红牛",
+      "api": "https://www.hongniuzy3.com/api.php/provide/vod",
+      "detail": "https://www.hongniuzy3.com",
+      "latencyMs": 522,
+      "sportsTypes": [
+        {
+          "name": "足球",
+          "id": 32
+        },
+        {
+          "name": "篮球",
+          "id": 33
         },
         {
           "name": "其他赛事",
@@ -247,60 +210,135 @@
       ]
     },
     {
-      "key": "wujinapi2",
-      "name": "无尽采集",
-      "api": "https://api.wujinapi.net/api.php/provide/vod",
-      "detail": "https://api.wujinapi.net",
-      "latencyMs": 506
-    },
-    {
-      "key": "zuidapi",
-      "name": "最大资源",
-      "api": "https://api.zuidapi.com/api.php/provide/vod",
-      "detail": "https://api.zuidapi.com",
-      "latencyMs": 275
-    },
-    {
-      "key": "hongniuzy2",
-      "name": "红牛资源",
-      "api": "https://www.hongniuzy2.com/api.php/provide/vod",
-      "detail": "https://www.hongniuzy2.com",
-      "latencyMs": 331
-    },
-    {
-      "key": "changzhang",
-      "name": "厂长 二号",
-      "api": "https://api.changzhang.tv/api.php/provide/vod",
-      "detail": "https://api.changzhang.tv",
-      "latencyMs": 587
-    },
-    {
-      "key": "dyttzy5",
-      "name": "天堂 弹幕",
-      "api": "http://dyttzy5.tv/api.php/provide/vod",
-      "detail": "http://dyttzy5.tv",
-      "latencyMs": 623
-    },
-    {
-      "key": "zuidazy",
-      "name": "最大资源站",
-      "api": "http://zuidazy.me/api.php/provide/vod",
-      "detail": "http://zuidazy.me",
-      "latencyMs": 403
+      "key": "dyttcj",
+      "name": "天堂 资源",
+      "api": "https://api.dyttcj.com/api.php/provide/vod",
+      "detail": "https://api.dyttcj.com",
+      "latencyMs": 522
     },
     {
       "key": "modu",
       "name": "魔都",
       "api": "https://caiji.moduapi.cc/api.php/provide/vod",
       "detail": "https://caiji.moduapi.cc",
-      "latencyMs": 746
+      "latencyMs": 532
     },
     {
       "key": "xinlangapi",
       "name": "新浪资源(切)",
       "api": "http://api.xinlangapi.com/xinlangapi.php/provide/vod",
       "detail": "http://api.xinlangapi.com",
-      "latencyMs": 526
+      "latencyMs": 550,
+      "sportsTypes": [
+        {
+          "name": "足球",
+          "id": 26
+        },
+        {
+          "name": "篮球",
+          "id": 27
+        },
+        {
+          "name": "其他赛事",
+          "id": 29
+        }
+      ]
+    },
+    {
+      "key": "91md",
+      "name": "麻豆资源站",
+      "api": "https://91md.me/api.php/provide/vod",
+      "detail": "https://91md.me",
+      "latencyMs": 304
+    },
+    {
+      "key": "wujinapi2",
+      "name": "无尽采集",
+      "api": "https://api.wujinapi.net/api.php/provide/vod",
+      "detail": "https://api.wujinapi.net",
+      "latencyMs": 556,
+      "sportsTypes": [
+        {
+          "name": "篮球",
+          "id": 39
+        }
+      ]
+    },
+    {
+      "key": "guangsu",
+      "name": "光速",
+      "api": "https://api.guangsuapi.com/api.php/provide/vod",
+      "detail": "https://api.guangsuapi.com",
+      "latencyMs": 647,
+      "sportsTypes": [
+        {
+          "name": "足球",
+          "id": 33
+        },
+        {
+          "name": "篮球",
+          "id": 34
+        },
+        {
+          "name": "其他赛事",
+          "id": 36
+        }
+      ]
+    },
+    {
+      "key": "huyaapi",
+      "name": "虎牙资源",
+      "api": "https://www.huyaapi.com/api.php/provide/vod",
+      "detail": "https://www.huyaapi.com",
+      "latencyMs": 664,
+      "sportsTypes": [
+        {
+          "name": "足球",
+          "id": 32
+        },
+        {
+          "name": "篮球",
+          "id": 33
+        },
+        {
+          "name": "其他赛事",
+          "id": 35
+        }
+      ]
+    },
+    {
+      "key": "zuidapi",
+      "name": "最大资源",
+      "api": "https://api.zuidapi.com/api.php/provide/vod",
+      "detail": "https://api.zuidapi.com",
+      "latencyMs": 713,
+      "sportsTypes": [
+        {
+          "name": "足球",
+          "id": 50
+        }
+      ]
+    },
+    {
+      "key": "subocaiji",
+      "name": "素博资源",
+      "api": "https://subocaiji.com/api.php/provide/vod",
+      "detail": "https://subocaiji.com",
+      "latencyMs": 560,
+      "sportsTypes": [
+        {
+          "name": "足球",
+          "id": 29
+        },
+        {
+          "name": "篮球",
+          "id": 30
+        },
+        {
+          "name": "其他赛事",
+          "id": 32
+        }
+      ]
     }
   ]
 }
