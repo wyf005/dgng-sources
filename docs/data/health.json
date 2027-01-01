@@ -1,36 +1,36 @@
 {
-  "updatedAt": "2026-12-31T10:57:41.818Z",
+  "updatedAt": "2027-01-01T11:07:19.308Z",
   "stats": {
-    "total": 78,
-    "online": 46,
+    "total": 85,
+    "online": 53,
     "nosearch": 5,
     "offline": 27
   },
   "subscribed": [
     "dyttzyapi2",
-    "jyzyapi2",
     "ffzy5",
-    "hongniuzy2",
+    "155api",
+    "huyaapi",
+    "jyzyapi2",
+    "wujinapi",
+    "zuidazy",
+    "zuidapi",
     "slapibf",
     "jszyapi",
-    "155api",
-    "wujinapi",
-    "hhzyapi",
-    "huyazy",
     "uku",
-    "ukuapi",
-    "zuidazy",
-    "xiaojizy",
-    "hongniu",
-    "dyttcj",
-    "modu",
-    "xinlangapi",
-    "91md",
-    "wujinapi2",
     "guangsu",
-    "huyaapi",
-    "zuidapi",
-    "subocaiji"
+    "dyttcj",
+    "hhzyapi",
+    "hongniu",
+    "huyazy",
+    "ukuapi",
+    "wujinapi2",
+    "subocaiji",
+    "hongniuzy22",
+    "xinlangapi",
+    "ffzy3",
+    "lzizy8",
+    "lbapi9"
   ],
   "sources": [
     {
@@ -39,29 +39,13 @@
       "api": "http://caiji.dyttzyapi.com/api.php/provide/vod/at/m3u8",
       "detail": "http://caiji.dyttzyapi.com",
       "status": "online",
-      "latencyMs": 76,
+      "latencyMs": 37,
       "error": null,
       "sample": "三体短篇集：平行之境",
       "failStreak": 0,
-      "lastOkAt": "2026-12-31T10:57:41.818Z",
+      "lastOkAt": "2027-01-01T11:07:19.308Z",
       "from": [
         "https://raw.githubusercontent.com/WDXwang/maccms-source-checker/main/output/tvbox.json"
-      ],
-      "subscribed": true
-    },
-    {
-      "key": "jyzyapi2",
-      "name": "金鹰资源站",
-      "api": "https://jyzyapi.com/provide/vod",
-      "detail": "https://jyzyapi.com",
-      "status": "online",
-      "latencyMs": 106,
-      "error": null,
-      "sample": "三体短篇集：平行之境",
-      "failStreak": 0,
-      "lastOkAt": "2026-12-31T10:57:41.818Z",
-      "from": [
-        "https://raw.githubusercontent.com/mylazily/ziyuanzhan/main/docs/data/online.json"
       ],
       "subscribed": true
     },
@@ -71,43 +55,108 @@
       "api": "https://ffzy5.tv/api.php/provide/vod",
       "detail": "https://ffzy5.tv",
       "status": "online",
-      "latencyMs": 190,
+      "latencyMs": 74,
       "error": null,
       "sample": "三体短篇集：平行之境",
       "failStreak": 0,
-      "lastOkAt": "2026-12-31T10:57:41.818Z",
+      "lastOkAt": "2027-01-01T11:07:19.308Z",
       "from": [
         "https://raw.githubusercontent.com/mylazily/ziyuanzhan/main/docs/data/online.json"
       ],
       "subscribed": true
     },
     {
-      "key": "xiaojizy",
-      "name": "小鸡资源站",
-      "api": "https://api.xiaojizy.live/provide/vod",
-      "detail": "https://api.xiaojizy.live",
+      "key": "155api",
+      "name": "155资源站",
+      "api": "https://155api.com/api.php/provide/vod",
+      "detail": "https://155api.com",
       "status": "online",
-      "latencyMs": 220,
+      "latencyMs": 77,
       "error": null,
-      "sample": "ゴミ捨て場で僕の残り香を漁る綺麗なおばさん。異常な執着と狂った汚部屋の性欲に、僕はズブズブと沼っていく彩奈リナ37歳 YOCH-037-u",
+      "sample": "（OwenGray AdiraAllure SmallHands3p）三体缠绵激情四射女方至无数次高潮【OwenGray】",
       "failStreak": 0,
-      "lastOkAt": "2026-12-31T10:57:41.818Z",
+      "lastOkAt": "2027-01-01T11:07:19.308Z",
       "from": [
         "https://raw.githubusercontent.com/mylazily/ziyuanzhan/main/docs/data/online.json"
       ],
       "subscribed": true
     },
     {
-      "key": "hongniuzy2",
-      "name": "红牛资源",
-      "api": "https://www.hongniuzy2.com/api.php/provide/vod",
-      "detail": "https://www.hongniuzy2.com",
+      "key": "huyaapi",
+      "name": "虎牙资源",
+      "api": "https://www.huyaapi.com/api.php/provide/vod",
+      "detail": "https://www.huyaapi.com",
       "status": "online",
-      "latencyMs": 255,
+      "latencyMs": 92,
       "error": null,
       "sample": "三体短篇集：平行之境",
       "failStreak": 0,
-      "lastOkAt": "2026-12-31T10:57:41.818Z",
+      "lastOkAt": "2027-01-01T11:07:19.308Z",
+      "from": [
+        "https://raw.githubusercontent.com/WDXwang/maccms-source-checker/main/output/tvbox.json"
+      ],
+      "subscribed": true
+    },
+    {
+      "key": "jyzyapi2",
+      "name": "金鹰 资源",
+      "api": "https://jyzyapi.com/provide/vod",
+      "detail": "https://jyzyapi.com",
+      "status": "online",
+      "latencyMs": 98,
+      "error": null,
+      "sample": "三体短篇集：平行之境",
+      "failStreak": 0,
+      "lastOkAt": "2027-01-01T11:07:19.308Z",
+      "from": [
+        "https://raw.githubusercontent.com/WDXwang/maccms-source-checker/main/output/tvbox.json",
+        "https://raw.githubusercontent.com/mylazily/ziyuanzhan/main/docs/data/online.json"
+      ],
+      "subscribed": true
+    },
+    {
+      "key": "wujinapi",
+      "name": "无尽",
+      "api": "https://api.wujinapi.com/api.php/provide/vod",
+      "detail": "https://api.wujinapi.com",
+      "status": "online",
+      "latencyMs": 116,
+      "error": null,
+      "sample": "斗罗大陆2：绝世唐门2023",
+      "failStreak": 0,
+      "lastOkAt": "2027-01-01T11:07:19.308Z",
+      "from": [
+        "https://zoe.im/tvbox/tvbox.json"
+      ],
+      "subscribed": true
+    },
+    {
+      "key": "zuidazy",
+      "name": "最大资源站",
+      "api": "http://zuidazy.me/api.php/provide/vod",
+      "detail": "http://zuidazy.me",
+      "status": "online",
+      "latencyMs": 116,
+      "error": null,
+      "sample": "01月01日 26-27赛季NBA常规赛 快船VS骑士",
+      "failStreak": 0,
+      "lastOkAt": "2027-01-01T11:07:19.308Z",
+      "from": [
+        "https://raw.githubusercontent.com/mylazily/ziyuanzhan/main/docs/data/online.json"
+      ],
+      "subscribed": true
+    },
+    {
+      "key": "zuidapi",
+      "name": "最大资源",
+      "api": "https://api.zuidapi.com/api.php/provide/vod",
+      "detail": "https://api.zuidapi.com",
+      "status": "online",
+      "latencyMs": 134,
+      "error": null,
+      "sample": "01月01日 26-27赛季NBA常规赛 快船VS骑士",
+      "failStreak": 0,
+      "lastOkAt": "2027-01-01T11:07:19.308Z",
       "from": [
         "https://raw.githubusercontent.com/WDXwang/maccms-source-checker/main/output/tvbox.json"
       ],
@@ -119,13 +168,45 @@
       "api": "https://slapibf.com/api.php/provide/vod",
       "detail": "https://slapibf.com",
       "status": "online",
-      "latencyMs": 267,
+      "latencyMs": 161,
       "error": null,
       "sample": "（OwenGray AdiraAllure SmallHands3p）三体缠绵激情四射女方至无数次高潮【OwenGray】",
       "failStreak": 0,
-      "lastOkAt": "2026-12-31T10:57:41.818Z",
+      "lastOkAt": "2027-01-01T11:07:19.308Z",
       "from": [
         "https://raw.githubusercontent.com/mylazily/ziyuanzhan/main/docs/data/online.json"
+      ],
+      "subscribed": true
+    },
+    {
+      "key": "hongniuzy22",
+      "name": "红牛资源站",
+      "api": "http://hongniuzy2.com/api.php/provide/vod",
+      "detail": "http://hongniuzy2.com",
+      "status": "online",
+      "latencyMs": 170,
+      "error": null,
+      "sample": "三体短篇集：平行之境",
+      "failStreak": 0,
+      "lastOkAt": "2027-01-01T11:07:19.308Z",
+      "from": [
+        "https://raw.githubusercontent.com/mylazily/ziyuanzhan/main/docs/data/online.json"
+      ],
+      "subscribed": true
+    },
+    {
+      "key": "ffzy3",
+      "name": "影视 | 非凡[直连]",
+      "api": "http://ffzy.tv/api.php/provide/vod",
+      "detail": "http://ffzy.tv",
+      "status": "online",
+      "latencyMs": 200,
+      "error": null,
+      "sample": "三体短篇集：平行之境",
+      "failStreak": 0,
+      "lastOkAt": "2027-01-01T11:07:19.308Z",
+      "from": [
+        "https://raw.githubusercontent.com/WDXwang/maccms-source-checker/main/output/tvbox.json"
       ],
       "subscribed": true
     },
@@ -135,93 +216,13 @@
       "api": "https://jszyapi.com/api.php/provide/vod",
       "detail": "https://jszyapi.com",
       "status": "online",
-      "latencyMs": 272,
+      "latencyMs": 222,
       "error": null,
       "sample": "三体短篇集：平行之境",
       "failStreak": 0,
-      "lastOkAt": "2026-12-31T10:57:41.818Z",
+      "lastOkAt": "2027-01-01T11:07:19.308Z",
       "from": [
         "https://raw.githubusercontent.com/WDXwang/maccms-source-checker/main/output/tvbox.json",
-        "https://raw.githubusercontent.com/mylazily/ziyuanzhan/main/docs/data/online.json"
-      ],
-      "subscribed": true
-    },
-    {
-      "key": "155api",
-      "name": "155资源站",
-      "api": "https://155api.com/api.php/provide/vod",
-      "detail": "https://155api.com",
-      "status": "online",
-      "latencyMs": 282,
-      "error": null,
-      "sample": "（OwenGray AdiraAllure SmallHands3p）三体缠绵激情四射女方至无数次高潮【OwenGray】",
-      "failStreak": 0,
-      "lastOkAt": "2026-12-31T10:57:41.818Z",
-      "from": [
-        "https://raw.githubusercontent.com/mylazily/ziyuanzhan/main/docs/data/online.json"
-      ],
-      "subscribed": true
-    },
-    {
-      "key": "91md",
-      "name": "麻豆资源站",
-      "api": "https://91md.me/api.php/provide/vod",
-      "detail": "https://91md.me",
-      "status": "online",
-      "latencyMs": 304,
-      "error": null,
-      "sample": "三丝party高度的同好灵魂契合淫妻绿奴丝主三体唯一-深绿岸NTR",
-      "failStreak": 0,
-      "lastOkAt": "2026-12-31T10:57:41.818Z",
-      "from": [
-        "https://raw.githubusercontent.com/mylazily/ziyuanzhan/main/docs/data/online.json"
-      ],
-      "subscribed": true
-    },
-    {
-      "key": "wujinapi",
-      "name": "无尽",
-      "api": "https://api.wujinapi.com/api.php/provide/vod",
-      "detail": "https://api.wujinapi.com",
-      "status": "online",
-      "latencyMs": 345,
-      "error": null,
-      "sample": "归途2026",
-      "failStreak": 0,
-      "lastOkAt": "2026-12-31T10:57:41.818Z",
-      "from": [
-        "https://zoe.im/tvbox/tvbox.json"
-      ],
-      "subscribed": true
-    },
-    {
-      "key": "hhzyapi",
-      "name": "豪华资源",
-      "api": "https://hhzyapi.com/api.php/provide/vod",
-      "detail": "https://hhzyapi.com",
-      "status": "online",
-      "latencyMs": 355,
-      "error": null,
-      "sample": "三体短篇集：平行之境",
-      "failStreak": 0,
-      "lastOkAt": "2026-12-31T10:57:41.818Z",
-      "from": [
-        "https://raw.githubusercontent.com/WDXwang/maccms-source-checker/main/output/tvbox.json"
-      ],
-      "subscribed": true
-    },
-    {
-      "key": "huyazy",
-      "name": "虎牙资源站",
-      "api": "https://huyazy.net/api.php/provide/vod",
-      "detail": "https://huyazy.net",
-      "status": "online",
-      "latencyMs": 406,
-      "error": null,
-      "sample": "三体短篇集：平行之境",
-      "failStreak": 0,
-      "lastOkAt": "2026-12-31T10:57:41.818Z",
-      "from": [
         "https://raw.githubusercontent.com/mylazily/ziyuanzhan/main/docs/data/online.json"
       ],
       "subscribed": true
@@ -232,63 +233,34 @@
       "api": "https://api.ukuapi88.com/api.php/provide/vod",
       "detail": "https://api.ukuapi88.com",
       "status": "online",
-      "latencyMs": 408,
+      "latencyMs": 231,
       "error": null,
       "sample": "三体短篇集：平行之境",
       "failStreak": 0,
-      "lastOkAt": "2026-12-31T10:57:41.818Z",
+      "lastOkAt": "2027-01-01T11:07:19.308Z",
       "from": [
         "local",
-        "https://zoe.im/tvbox/tvbox.json"
-      ],
-      "subscribed": true
-    },
-    {
-      "key": "ukuapi",
-      "name": "U酷资源",
-      "api": "https://api.ukuapi.com/api.php/provide/vod",
-      "detail": "https://api.ukuapi.com",
-      "status": "online",
-      "latencyMs": 448,
-      "error": null,
-      "sample": "三体短篇集：平行之境",
-      "failStreak": 0,
-      "lastOkAt": "2026-12-31T10:57:41.818Z",
-      "from": [
+        "https://zoe.im/tvbox/tvbox.json",
         "https://raw.githubusercontent.com/WDXwang/maccms-source-checker/main/output/tvbox.json"
       ],
       "subscribed": true
     },
     {
-      "key": "zuidazy",
-      "name": "最大资源站",
-      "api": "http://zuidazy.me/api.php/provide/vod",
-      "detail": "http://zuidazy.me",
+      "key": "guangsu",
+      "name": "光速",
+      "api": "https://api.guangsuapi.com/api.php/provide/vod",
+      "detail": "https://api.guangsuapi.com",
       "status": "online",
-      "latencyMs": 455,
-      "error": null,
-      "sample": "今天好好吃",
-      "failStreak": 0,
-      "lastOkAt": "2026-12-31T10:57:41.818Z",
-      "from": [
-        "https://raw.githubusercontent.com/mylazily/ziyuanzhan/main/docs/data/online.json"
-      ],
-      "subscribed": true
-    },
-    {
-      "key": "hongniu",
-      "name": "红牛",
-      "api": "https://www.hongniuzy3.com/api.php/provide/vod",
-      "detail": "https://www.hongniuzy3.com",
-      "status": "online",
-      "latencyMs": 522,
+      "latencyMs": 233,
       "error": null,
       "sample": "三体短篇集：平行之境",
       "failStreak": 0,
-      "lastOkAt": "2026-12-31T10:57:41.818Z",
+      "lastOkAt": "2027-01-01T11:07:19.308Z",
       "from": [
         "local",
-        "https://zoe.im/tvbox/tvbox.json"
+        "https://zoe.im/tvbox/tvbox.json",
+        "https://raw.githubusercontent.com/WDXwang/maccms-source-checker/main/output/tvbox.json",
+        "https://raw.githubusercontent.com/mylazily/ziyuanzhan/main/docs/data/online.json"
       ],
       "subscribed": true
     },
@@ -298,45 +270,93 @@
       "api": "https://api.dyttcj.com/api.php/provide/vod",
       "detail": "https://api.dyttcj.com",
       "status": "online",
-      "latencyMs": 522,
+      "latencyMs": 239,
       "error": null,
       "sample": "三体短篇集：平行之境",
       "failStreak": 0,
-      "lastOkAt": "2026-12-31T10:57:41.818Z",
+      "lastOkAt": "2027-01-01T11:07:19.308Z",
       "from": [
         "https://raw.githubusercontent.com/WDXwang/maccms-source-checker/main/output/tvbox.json"
       ],
       "subscribed": true
     },
     {
-      "key": "modu",
-      "name": "魔都",
-      "api": "https://caiji.moduapi.cc/api.php/provide/vod",
-      "detail": "https://caiji.moduapi.cc",
+      "key": "hhzyapi",
+      "name": "豪华资源",
+      "api": "https://hhzyapi.com/api.php/provide/vod",
+      "detail": "https://hhzyapi.com",
       "status": "online",
-      "latencyMs": 532,
+      "latencyMs": 257,
       "error": null,
       "sample": "三体短篇集：平行之境",
       "failStreak": 0,
-      "lastOkAt": "2026-12-31T10:57:41.818Z",
+      "lastOkAt": "2027-01-01T11:07:19.308Z",
+      "from": [
+        "https://raw.githubusercontent.com/WDXwang/maccms-source-checker/main/output/tvbox.json"
+      ],
+      "subscribed": true
+    },
+    {
+      "key": "hongniu",
+      "name": "红牛",
+      "api": "https://www.hongniuzy3.com/api.php/provide/vod",
+      "detail": "https://www.hongniuzy3.com",
+      "status": "online",
+      "latencyMs": 266,
+      "error": null,
+      "sample": "三体短篇集：平行之境",
+      "failStreak": 0,
+      "lastOkAt": "2027-01-01T11:07:19.308Z",
       "from": [
         "local",
-        "https://zoe.im/tvbox/tvbox.json",
+        "https://zoe.im/tvbox/tvbox.json"
+      ],
+      "subscribed": true
+    },
+    {
+      "key": "lzizy8",
+      "name": "量子 二号",
+      "api": "https://lzizy8.com/api.php/provide/vod",
+      "detail": "https://lzizy8.com",
+      "status": "online",
+      "latencyMs": 298,
+      "error": null,
+      "sample": "三体短篇集：平行之境",
+      "failStreak": 0,
+      "lastOkAt": "2027-01-01T11:07:19.308Z",
+      "from": [
         "https://raw.githubusercontent.com/WDXwang/maccms-source-checker/main/output/tvbox.json"
       ],
       "subscribed": true
     },
     {
-      "key": "xinlangapi",
-      "name": "新浪资源(切)",
-      "api": "http://api.xinlangapi.com/xinlangapi.php/provide/vod",
-      "detail": "http://api.xinlangapi.com",
+      "key": "huyazy",
+      "name": "虎牙 资源",
+      "api": "https://huyazy.net/api.php/provide/vod",
+      "detail": "https://huyazy.net",
       "status": "online",
-      "latencyMs": 550,
+      "latencyMs": 302,
       "error": null,
       "sample": "三体短篇集：平行之境",
       "failStreak": 0,
-      "lastOkAt": "2026-12-31T10:57:41.818Z",
+      "lastOkAt": "2027-01-01T11:07:19.308Z",
+      "from": [
+        "https://raw.githubusercontent.com/WDXwang/maccms-source-checker/main/output/tvbox.json",
+        "https://raw.githubusercontent.com/mylazily/ziyuanzhan/main/docs/data/online.json"
+      ],
+      "subscribed": true
+    },
+    {
+      "key": "ukuapi",
+      "name": "U酷资源",
+      "api": "https://api.ukuapi.com/api.php/provide/vod",
+      "detail": "https://api.ukuapi.com",
+      "status": "online",
+      "latencyMs": 307,
+      "error": null,
+      "sample": "三体短篇集：平行之境",
+      "failStreak": 0,
+      "lastOkAt": "2027-01-01T11:07:19.308Z",
       "from": [
         "https://raw.githubusercontent.com/WDXwang/maccms-source-checker/main/output/tvbox.json"
       ],
@@ -348,11 +368,11 @@
       "api": "https://api.wujinapi.net/api.php/provide/vod",
       "detail": "https://api.wujinapi.net",
       "status": "online",
-      "latencyMs": 556,
+      "latencyMs": 329,
       "error": null,
-      "sample": "归途2026",
+      "sample": "斗罗大陆2：绝世唐门2023",
       "failStreak": 0,
-      "lastOkAt": "2026-12-31T10:57:41.818Z",
+      "lastOkAt": "2027-01-01T11:07:19.308Z",
       "from": [
         "https://raw.githubusercontent.com/WDXwang/maccms-source-checker/main/output/tvbox.json"
       ],
@@ -364,66 +384,111 @@
       "api": "https://subocaiji.com/api.php/provide/vod",
       "detail": "https://subocaiji.com",
       "status": "online",
-      "latencyMs": 560,
+      "latencyMs": 339,
       "error": null,
       "sample": "三体短篇集：平行之境",
       "failStreak": 0,
-      "lastOkAt": "2026-12-31T10:57:41.818Z",
+      "lastOkAt": "2027-01-01T11:07:19.308Z",
       "from": [
         "https://raw.githubusercontent.com/WDXwang/maccms-source-checker/main/output/tvbox.json"
       ],
       "subscribed": true
     },
     {
-      "key": "guangsu",
-      "name": "光速",
-      "api": "https://api.guangsuapi.com/api.php/provide/vod",
-      "detail": "https://api.guangsuapi.com",
+      "key": "lbapi9",
+      "name": "乐播资源站",
+      "api": "https://lbapi9.com/api.php/provide/vod",
+      "detail": "https://lbapi9.com",
       "status": "online",
-      "latencyMs": 647,
+      "latencyMs": 364,
       "error": null,
-      "sample": "三体短篇集：平行之境",
+      "sample": "3D 三体 路人女",
       "failStreak": 0,
-      "lastOkAt": "2026-12-31T10:57:41.818Z",
+      "lastOkAt": "2027-01-01T11:07:19.308Z",
       "from": [
-        "local",
-        "https://zoe.im/tvbox/tvbox.json",
-        "https://raw.githubusercontent.com/WDXwang/maccms-source-checker/main/output/tvbox.json",
         "https://raw.githubusercontent.com/mylazily/ziyuanzhan/main/docs/data/online.json"
       ],
       "subscribed": true
     },
     {
-      "key": "huyaapi",
-      "name": "虎牙资源",
-      "api": "https://www.huyaapi.com/api.php/provide/vod",
-      "detail": "https://www.huyaapi.com",
+      "key": "xinlangapi",
+      "name": "新浪资源(切)",
+      "api": "http://api.xinlangapi.com/xinlangapi.php/provide/vod",
+      "detail": "http://api.xinlangapi.com",
       "status": "online",
-      "latencyMs": 664,
+      "latencyMs": 449,
       "error": null,
       "sample": "三体短篇集：平行之境",
       "failStreak": 0,
-      "lastOkAt": "2026-12-31T10:57:41.818Z",
+      "lastOkAt": "2027-01-01T11:07:19.308Z",
       "from": [
         "https://raw.githubusercontent.com/WDXwang/maccms-source-checker/main/output/tvbox.json"
       ],
       "subscribed": true
     },
     {
-      "key": "zuidapi",
-      "name": "最大资源",
-      "api": "https://api.zuidapi.com/api.php/provide/vod",
-      "detail": "https://api.zuidapi.com",
+      "key": "jisuziyuan",
+      "name": "极速 二号",
+      "api": "http://www.jisuziyuan.com/api.php/provide/vod",
+      "detail": "http://www.jisuziyuan.com",
       "status": "online",
-      "latencyMs": 713,
+      "latencyMs": 461,
       "error": null,
-      "sample": "今天好好吃",
+      "sample": "三体短篇集：平行之境",
       "failStreak": 0,
-      "lastOkAt": "2026-12-31T10:57:41.818Z",
+      "lastOkAt": "2027-01-01T11:07:19.308Z",
       "from": [
         "https://raw.githubusercontent.com/WDXwang/maccms-source-checker/main/output/tvbox.json"
       ],
-      "subscribed": true
+      "subscribed": false
+    },
+    {
+      "key": "changzhang",
+      "name": "厂长 二号",
+      "api": "https://api.changzhang.tv/api.php/provide/vod",
+      "detail": "https://api.changzhang.tv",
+      "status": "online",
+      "latencyMs": 461,
+      "error": null,
+      "sample": "三体短篇集：平行之境",
+      "failStreak": 0,
+      "lastOkAt": "2027-01-01T11:07:19.308Z",
+      "from": [
+        "https://raw.githubusercontent.com/WDXwang/maccms-source-checker/main/output/tvbox.json"
+      ],
+      "subscribed": false
+    },
+    {
+      "key": "dyttzy5",
+      "name": "天堂 弹幕",
+      "api": "http://dyttzy5.tv/api.php/provide/vod",
+      "detail": "http://dyttzy5.tv",
+      "status": "online",
+      "latencyMs": 533,
+      "error": null,
+      "sample": "三体短篇集：平行之境",
+      "failStreak": 0,
+      "lastOkAt": "2027-01-01T11:07:19.308Z",
+      "from": [
+        "https://raw.githubusercontent.com/WDXwang/maccms-source-checker/main/output/tvbox.json"
+      ],
+      "subscribed": false
+    },
+    {
+      "key": "bfzy2",
+      "name": "暴风 镜像",
+      "api": "https://bfzy2.tv/api.php/provide/vod",
+      "detail": "https://bfzy2.tv",
+      "status": "online",
+      "latencyMs": 557,
+      "error": null,
+      "sample": "三体短篇集：平行之境",
+      "failStreak": 0,
+      "lastOkAt": "2027-01-01T11:07:19.308Z",
+      "from": [
+        "https://raw.githubusercontent.com/WDXwang/maccms-source-checker/main/output/tvbox.json"
+      ],
+      "subscribed": false
     },
     {
       "key": "bfzyapi",
@@ -431,11 +496,11 @@
       "api": "https://bfzyapi.com/api.php/provide/vod",
       "detail": "https://bfzyapi.com",
       "status": "online",
-      "latencyMs": 768,
+      "latencyMs": 563,
       "error": null,
       "sample": "三体短篇集：平行之境",
       "failStreak": 0,
-      "lastOkAt": "2026-12-31T10:57:41.818Z",
+      "lastOkAt": "2027-01-01T11:07:19.308Z",
       "from": [
         "https://raw.githubusercontent.com/WDXwang/maccms-source-checker/main/output/tvbox.json",
         "https://raw.githubusercontent.com/mylazily/ziyuanzhan/main/docs/data/online.json"
@@ -444,33 +509,66 @@
     },
     {
       "key": "subocj",
-      "name": "速播资源站",
+      "name": "速播 资源",
       "api": "https://subocj.com/api.php/provide/vod",
       "detail": "https://subocj.com",
       "status": "online",
-      "latencyMs": 783,
+      "latencyMs": 617,
       "error": null,
       "sample": "三体短篇集：平行之境",
       "failStreak": 0,
-      "lastOkAt": "2026-12-31T10:57:41.818Z",
+      "lastOkAt": "2027-01-01T11:07:19.308Z",
+      "from": [
+        "https://raw.githubusercontent.com/WDXwang/maccms-source-checker/main/output/tvbox.json",
+        "https://raw.githubusercontent.com/mylazily/ziyuanzhan/main/docs/data/online.json"
+      ],
+      "subscribed": false
+    },
+    {
+      "key": "ffzyapi",
+      "name": "非凡资源",
+      "api": "https://cj.ffzyapi.com/api.php/provide/vod",
+      "detail": "https://cj.ffzyapi.com",
+      "status": "online",
+      "latencyMs": 641,
+      "error": null,
+      "sample": "三体短篇集：平行之境",
+      "failStreak": 0,
+      "lastOkAt": "2027-01-01T11:07:19.308Z",
+      "from": [
+        "https://raw.githubusercontent.com/WDXwang/maccms-source-checker/main/output/tvbox.json"
+      ],
+      "subscribed": false
+    },
+    {
+      "key": "91md",
+      "name": "麻豆资源站",
+      "api": "https://91md.me/api.php/provide/vod",
+      "detail": "https://91md.me",
+      "status": "online",
+      "latencyMs": 663,
+      "error": null,
+      "sample": "三丝party高度的同好灵魂契合淫妻绿奴丝主三体唯一-深绿岸NTR",
+      "failStreak": 0,
+      "lastOkAt": "2027-01-01T11:07:19.308Z",
       "from": [
         "https://raw.githubusercontent.com/mylazily/ziyuanzhan/main/docs/data/online.json"
       ],
       "subscribed": false
     },
     {
-      "key": "ffzy2",
-      "name": "非凡备用",
-      "api": "https://api.ffzyapi.com/api.php/provide/vod",
-      "detail": "https://api.ffzyapi.com",
+      "key": "haohuazy",
+      "name": "豪华资源站",
+      "api": "https://haohuazy.com/api.php/provide/vod",
+      "detail": "https://haohuazy.com",
       "status": "online",
-      "latencyMs": 873,
+      "latencyMs": 711,
       "error": null,
       "sample": "三体短篇集：平行之境",
       "failStreak": 0,
-      "lastOkAt": "2026-12-31T10:57:41.818Z",
+      "lastOkAt": "2027-01-01T11:07:19.308Z",
       "from": [
-        "local"
+        "https://raw.githubusercontent.com/mylazily/ziyuanzhan/main/docs/data/online.json"
       ],
       "subscribed": false
     },
@@ -480,11 +578,11 @@
       "api": "https://apilj.com/api.php/provide/vod",
       "detail": "https://apilj.com",
       "status": "online",
-      "latencyMs": 904,
+      "latencyMs": 733,
       "error": null,
       "sample": "3D 三体 路人女",
       "failStreak": 0,
-      "lastOkAt": "2026-12-31T10:57:41.818Z",
+      "lastOkAt": "2027-01-01T11:07:19.308Z",
       "from": [
         "https://raw.githubusercontent.com/mylazily/ziyuanzhan/main/docs/data/online.json"
       ],
@@ -496,31 +594,29 @@
       "api": "https://shayuapi.com/api.php/provide/vod",
       "detail": "https://shayuapi.com",
       "status": "online",
-      "latencyMs": 922,
+      "latencyMs": 765,
       "error": null,
       "sample": "3D 三体 路人女",
       "failStreak": 0,
-      "lastOkAt": "2026-12-31T10:57:41.818Z",
+      "lastOkAt": "2027-01-01T11:07:19.308Z",
       "from": [
         "https://raw.githubusercontent.com/mylazily/ziyuanzhan/main/docs/data/online.json"
       ],
       "subscribed": false
     },
     {
-      "key": "wujin",
-      "name": "无尽资源",
-      "api": "https://api.wujinapi.me/api.php/provide/vod",
-      "detail": "https://api.wujinapi.me",
+      "key": "jyzy2",
+      "name": "金鹰点播",
+      "api": "https://jinyingzy.com/api.php/provide/vod",
+      "detail": "https://jinyingzy.com",
       "status": "online",
-      "latencyMs": 924,
+      "latencyMs": 770,
       "error": null,
-      "sample": "归途2026",
+      "sample": "三体短篇集：平行之境",
       "failStreak": 0,
-      "lastOkAt": "2026-12-31T10:57:41.818Z",
+      "lastOkAt": "2027-01-01T11:07:19.308Z",
       "from": [
-        "local",
-        "https://raw.githubusercontent.com/WDXwang/maccms-source-checker/main/output/tvbox.json",
-        "https://raw.githubusercontent.com/mylazily/ziyuanzhan/main/docs/data/online.json"
+        "local"
       ],
       "subscribed": false
     },
@@ -530,11 +626,11 @@
       "api": "https://www.mdzyapi.com/api.php/provide/vod",
       "detail": "https://www.mdzyapi.com",
       "status": "online",
-      "latencyMs": 1018,
+      "latencyMs": 789,
       "error": null,
       "sample": "三体短篇集：平行之境",
       "failStreak": 0,
-      "lastOkAt": "2026-12-31T10:57:41.818Z",
+      "lastOkAt": "2027-01-01T11:07:19.308Z",
       "from": [
         "local",
         "https://raw.githubusercontent.com/WDXwang/maccms-source-checker/main/output/tvbox.json",
@@ -543,35 +639,53 @@
       "subscribed": false
     },
     {
-      "key": "ikun",
-      "name": "爱坤",
-      "api": "https://ikunzyapi.com/api.php/provide/vod",
-      "detail": "https://ikunzyapi.com",
+      "key": "ffzy2",
+      "name": "非凡备用",
+      "api": "https://api.ffzyapi.com/api.php/provide/vod",
+      "detail": "https://api.ffzyapi.com",
       "status": "online",
-      "latencyMs": 1023,
+      "latencyMs": 823,
       "error": null,
       "sample": "三体短篇集：平行之境",
       "failStreak": 0,
-      "lastOkAt": "2026-12-31T10:57:41.818Z",
+      "lastOkAt": "2027-01-01T11:07:19.308Z",
       "from": [
-        "local",
-        "https://zoe.im/tvbox/tvbox.json",
-        "https://raw.githubusercontent.com/mylazily/ziyuanzhan/main/docs/data/online.json"
+        "local"
       ],
       "subscribed": false
     },
     {
-      "key": "lbapi9",
-      "name": "乐播资源站",
-      "api": "https://lbapi9.com/api.php/provide/vod",
-      "detail": "https://lbapi9.com",
+      "key": "modu",
+      "name": "魔都",
+      "api": "https://caiji.moduapi.cc/api.php/provide/vod",
+      "detail": "https://caiji.moduapi.cc",
       "status": "online",
-      "latencyMs": 1058,
+      "latencyMs": 859,
       "error": null,
-      "sample": "3D 三体 路人女",
+      "sample": "三体短篇集：平行之境",
       "failStreak": 0,
-      "lastOkAt": "2026-12-31T10:57:41.818Z",
+      "lastOkAt": "2027-01-01T11:07:19.308Z",
       "from": [
+        "local",
+        "https://zoe.im/tvbox/tvbox.json",
+        "https://raw.githubusercontent.com/WDXwang/maccms-source-checker/main/output/tvbox.json"
+      ],
+      "subscribed": false
+    },
+    {
+      "key": "wujin",
+      "name": "无尽资源",
+      "api": "https://api.wujinapi.me/api.php/provide/vod",
+      "detail": "https://api.wujinapi.me",
+      "status": "online",
+      "latencyMs": 887,
+      "error": null,
+      "sample": "斗罗大陆2：绝世唐门2023",
+      "failStreak": 0,
+      "lastOkAt": "2027-01-01T11:07:19.308Z",
+      "from": [
+        "local",
+        "https://raw.githubusercontent.com/WDXwang/maccms-source-checker/main/output/tvbox.json",
         "https://raw.githubusercontent.com/mylazily/ziyuanzhan/main/docs/data/online.json"
       ],
       "subscribed": false
@@ -582,75 +696,45 @@
       "api": "https://cj.rycjapi.com/api.php/provide/vod",
       "detail": "https://cj.rycjapi.com",
       "status": "online",
-      "latencyMs": 1081,
+      "latencyMs": 893,
       "error": null,
       "sample": "三体短篇集：平行之境",
       "failStreak": 0,
-      "lastOkAt": "2026-12-31T10:57:41.818Z",
+      "lastOkAt": "2027-01-01T11:07:19.308Z",
       "from": [
         "https://raw.githubusercontent.com/WDXwang/maccms-source-checker/main/output/tvbox.json"
       ],
       "subscribed": false
     },
     {
-      "key": "ffzyapi",
-      "name": "非凡资源",
-      "api": "https://cj.ffzyapi.com/api.php/provide/vod",
-      "detail": "https://cj.ffzyapi.com",
+      "key": "ikun",
+      "name": "爱坤",
+      "api": "https://ikunzyapi.com/api.php/provide/vod",
+      "detail": "https://ikunzyapi.com",
       "status": "online",
-      "latencyMs": 1120,
+      "latencyMs": 903,
       "error": null,
       "sample": "三体短篇集：平行之境",
       "failStreak": 0,
-      "lastOkAt": "2026-12-31T10:57:41.818Z",
+      "lastOkAt": "2027-01-01T11:07:19.308Z",
       "from": [
-        "https://raw.githubusercontent.com/WDXwang/maccms-source-checker/main/output/tvbox.json"
+        "local",
+        "https://zoe.im/tvbox/tvbox.json",
+        "https://raw.githubusercontent.com/mylazily/ziyuanzhan/main/docs/data/online.json"
       ],
       "subscribed": false
     },
     {
-      "key": "jyzy2",
-      "name": "金鹰点播",
-      "api": "https://jinyingzy.com/api.php/provide/vod",
-      "detail": "https://jinyingzy.com",
+      "key": "xiaojizy",
+      "name": "小鸡资源站",
+      "api": "https://api.xiaojizy.live/provide/vod",
+      "detail": "https://api.xiaojizy.live",
       "status": "online",
-      "latencyMs": 1179,
+      "latencyMs": 907,
       "error": null,
-      "sample": "三体短篇集：平行之境",
+      "sample": "符文少女的一天3",
       "failStreak": 0,
-      "lastOkAt": "2026-12-31T10:57:41.818Z",
-      "from": [
-        "local"
-      ],
-      "subscribed": false
-    },
-    {
-      "key": "lziapi",
-      "name": "量子资源",
-      "api": "https://cj.lziapi.com/api.php/provide/vod",
-      "detail": "https://cj.lziapi.com",
-      "status": "online",
-      "latencyMs": 1189,
-      "error": null,
-      "sample": "三体短篇集：平行之境",
-      "failStreak": 0,
-      "lastOkAt": "2026-12-31T10:57:41.818Z",
-      "from": [
-        "https://raw.githubusercontent.com/WDXwang/maccms-source-checker/main/output/tvbox.json"
-      ],
-      "subscribed": false
-    },
-    {
-      "key": "haohuazy",
-      "name": "豪华资源站",
-      "api": "https://haohuazy.com/api.php/provide/vod",
-      "detail": "https://haohuazy.com",
-      "status": "online",
-      "latencyMs": 1249,
-      "error": null,
-      "sample": "三体短篇集：平行之境",
-      "failStreak": 0,
-      "lastOkAt": "2026-12-31T10:57:41.818Z",
+      "lastOkAt": "2027-01-01T11:07:19.308Z",
       "from": [
         "https://raw.githubusercontent.com/mylazily/ziyuanzhan/main/docs/data/online.json"
       ],
@@ -662,108 +746,11 @@
       "api": "https://jipinvip1.com/api.php/provide/vod",
       "detail": "https://jipinvip1.com",
       "status": "online",
-      "latencyMs": 1475,
+      "latencyMs": 916,
       "error": null,
       "sample": "MDEX-011 师生乱伦!!学生操老师。无锡某中学已婚女老师出轨高三体育生小鲜肉，酒店开房偷拍",
       "failStreak": 0,
-      "lastOkAt": "2026-12-31T10:57:41.818Z",
-      "from": [
-        "https://raw.githubusercontent.com/mylazily/ziyuanzhan/main/docs/data/online.json"
-      ],
-      "subscribed": false
-    },
-    {
-      "key": "danaizi",
-      "name": "大X子资源站",
-      "api": "https://apidanaizi.com/api.php/provide/vod",
-      "detail": "https://apidanaizi.com",
-      "status": "online",
-      "latencyMs": 1509,
-      "error": null,
-      "sample": "写真女神似鸟日菜首度解禁 SSIS-552-C 三体位连发高潮不断 蜜桃臀摇晃绝顶升天",
-      "failStreak": 0,
-      "lastOkAt": "2026-12-31T10:57:41.818Z",
-      "from": [
-        "https://raw.githubusercontent.com/mylazily/ziyuanzhan/main/docs/data/online.json"
-      ],
-      "subscribed": false
-    },
-    {
-      "key": "liangzi",
-      "name": "量子",
-      "api": "https://cj.lzcaiji.com/api.php/provide/vod",
-      "detail": "https://cj.lzcaiji.com",
-      "status": "online",
-      "latencyMs": 1514,
-      "error": null,
-      "sample": "三体短篇集：平行之境",
-      "failStreak": 0,
-      "lastOkAt": "2026-12-31T10:57:41.818Z",
-      "from": [
-        "local",
-        "https://zoe.im/tvbox/tvbox.json"
-      ],
-      "subscribed": false
-    },
-    {
-      "key": "fqzy",
-      "name": "番茄资源站",
-      "api": "https://fqzy.me/api.php/provide/vod",
-      "detail": "https://fqzy.me",
-      "status": "online",
-      "latencyMs": 1536,
-      "error": null,
-      "sample": "3D 三体 路人女",
-      "failStreak": 0,
-      "lastOkAt": "2026-12-31T10:57:41.818Z",
-      "from": [
-        "https://raw.githubusercontent.com/mylazily/ziyuanzhan/main/docs/data/online.json"
-      ],
-      "subscribed": false
-    },
-    {
-      "key": "juliang",
-      "name": "巨量资源",
-      "api": "https://api.juliang.live/api/provide/vod",
-      "detail": "https://api.juliang.live",
-      "status": "online",
-      "latencyMs": 1669,
-      "error": null,
-      "sample": "三体短篇集：平行之境",
-      "failStreak": 0,
-      "lastOkAt": "2026-12-31T10:57:41.818Z",
-      "from": [
-        "https://raw.githubusercontent.com/WDXwang/maccms-source-checker/main/output/tvbox.json"
-      ],
-      "subscribed": false
-    },
-    {
-      "key": "iqiyizyapi",
-      "name": "爱奇艺资源站",
-      "api": "https://iqiyizyapi.com/api.php/provide/vod",
-      "detail": "https://iqiyizyapi.com",
-      "status": "online",
-      "latencyMs": 1699,
-      "error": null,
-      "sample": "三体短篇集：平行之境",
-      "failStreak": 0,
-      "lastOkAt": "2026-12-31T10:57:41.818Z",
-      "from": [
-        "https://raw.githubusercontent.com/mylazily/ziyuanzhan/main/docs/data/online.json"
-      ],
-      "subscribed": false
-    },
-    {
-      "key": "thzy1",
-      "name": "桃花资源站",
-      "api": "https://thzy1.me/api.php/provide/vod",
-      "detail": "https://thzy1.me",
-      "status": "online",
-      "latencyMs": 1754,
-      "error": null,
-      "sample": "FC2-PPV-4465476Sujiman最色情的身体守护者宇都中的无接触口交真是高超美丽的巨山麻雀美丽的臀部还有美男的三体赤裸",
-      "failStreak": 0,
-      "lastOkAt": "2026-12-31T10:57:41.818Z",
+      "lastOkAt": "2027-01-01T11:07:19.308Z",
       "from": [
         "https://raw.githubusercontent.com/mylazily/ziyuanzhan/main/docs/data/online.json"
       ],
@@ -775,14 +762,143 @@
       "api": "https://360zy.com/api.php/provide/vod",
       "detail": "https://360zy.com",
       "status": "online",
-      "latencyMs": 2057,
+      "latencyMs": 1020,
       "error": null,
       "sample": "三体短篇集：平行之境",
       "failStreak": 0,
-      "lastOkAt": "2026-12-31T10:57:41.818Z",
+      "lastOkAt": "2027-01-01T11:07:19.308Z",
       "from": [
         "local",
         "https://raw.githubusercontent.com/WDXwang/maccms-source-checker/main/output/tvbox.json",
+        "https://raw.githubusercontent.com/mylazily/ziyuanzhan/main/docs/data/online.json"
+      ],
+      "subscribed": false
+    },
+    {
+      "key": "lziapi",
+      "name": "量子资源",
+      "api": "https://cj.lziapi.com/api.php/provide/vod",
+      "detail": "https://cj.lziapi.com",
+      "status": "online",
+      "latencyMs": 1063,
+      "error": null,
+      "sample": "三体短篇集：平行之境",
+      "failStreak": 0,
+      "lastOkAt": "2027-01-01T11:07:19.308Z",
+      "from": [
+        "https://raw.githubusercontent.com/WDXwang/maccms-source-checker/main/output/tvbox.json"
+      ],
+      "subscribed": false
+    },
+    {
+      "key": "liangzi",
+      "name": "量子",
+      "api": "https://cj.lzcaiji.com/api.php/provide/vod",
+      "detail": "https://cj.lzcaiji.com",
+      "status": "online",
+      "latencyMs": 1240,
+      "error": null,
+      "sample": "三体短篇集：平行之境",
+      "failStreak": 0,
+      "lastOkAt": "2027-01-01T11:07:19.308Z",
+      "from": [
+        "local",
+        "https://zoe.im/tvbox/tvbox.json"
+      ],
+      "subscribed": false
+    },
+    {
+      "key": "juliang",
+      "name": "巨量资源",
+      "api": "https://api.juliang.live/api/provide/vod",
+      "detail": "https://api.juliang.live",
+      "status": "online",
+      "latencyMs": 1304,
+      "error": null,
+      "sample": "三体短篇集：平行之境",
+      "failStreak": 0,
+      "lastOkAt": "2027-01-01T11:07:19.308Z",
+      "from": [
+        "https://raw.githubusercontent.com/WDXwang/maccms-source-checker/main/output/tvbox.json"
+      ],
+      "subscribed": false
+    },
+    {
+      "key": "danaizi",
+      "name": "大X子资源站",
+      "api": "https://apidanaizi.com/api.php/provide/vod",
+      "detail": "https://apidanaizi.com",
+      "status": "online",
+      "latencyMs": 1325,
+      "error": null,
+      "sample": "写真女神似鸟日菜首度解禁 SSIS-552-C 三体位连发高潮不断 蜜桃臀摇晃绝顶升天",
+      "failStreak": 0,
+      "lastOkAt": "2027-01-01T11:07:19.308Z",
+      "from": [
+        "https://raw.githubusercontent.com/mylazily/ziyuanzhan/main/docs/data/online.json"
+      ],
+      "subscribed": false
+    },
+    {
+      "key": "jjzyapi",
+      "name": "巨量 资源",
+      "api": "http://caiji.jjzyapi.com/api.php/provide/vod",
+      "detail": "http://caiji.jjzyapi.com",
+      "status": "online",
+      "latencyMs": 1583,
+      "error": null,
+      "sample": "三体短篇集：平行之境",
+      "failStreak": 0,
+      "lastOkAt": "2027-01-01T11:07:19.308Z",
+      "from": [
+        "https://raw.githubusercontent.com/WDXwang/maccms-source-checker/main/output/tvbox.json"
+      ],
+      "subscribed": false
+    },
+    {
+      "key": "fqzy",
+      "name": "番茄资源站",
+      "api": "https://fqzy.me/api.php/provide/vod",
+      "detail": "https://fqzy.me",
+      "status": "online",
+      "latencyMs": 1674,
+      "error": null,
+      "sample": "3D 三体 路人女",
+      "failStreak": 0,
+      "lastOkAt": "2027-01-01T11:07:19.308Z",
+      "from": [
+        "https://raw.githubusercontent.com/mylazily/ziyuanzhan/main/docs/data/online.json"
+      ],
+      "subscribed": false
+    },
+    {
+      "key": "thzy1",
+      "name": "桃花资源站",
+      "api": "https://thzy1.me/api.php/provide/vod",
+      "detail": "https://thzy1.me",
+      "status": "online",
+      "latencyMs": 1806,
+      "error": null,
+      "sample": "FC2-PPV-4465476Sujiman最色情的身体守护者宇都中的无接触口交真是高超美丽的巨山麻雀美丽的臀部还有美男的三体赤裸",
+      "failStreak": 0,
+      "lastOkAt": "2027-01-01T11:07:19.308Z",
+      "from": [
+        "https://raw.githubusercontent.com/mylazily/ziyuanzhan/main/docs/data/online.json"
+      ],
+      "subscribed": false
+    },
+    {
+      "key": "iqiyizyapi",
+      "name": "爱奇艺资源站",
+      "api": "https://iqiyizyapi.com/api.php/provide/vod",
+      "detail": "https://iqiyizyapi.com",
+      "status": "online",
+      "latencyMs": 2268,
+      "error": null,
+      "sample": "三体短篇集：平行之境",
+      "failStreak": 0,
+      "lastOkAt": "2027-01-01T11:07:19.308Z",
+      "from": [
         "https://raw.githubusercontent.com/mylazily/ziyuanzhan/main/docs/data/online.json"
       ],
       "subscribed": false
@@ -793,10 +909,10 @@
       "api": "https://api.niuniuzy.me/api.php/provide/vod",
       "detail": "https://api.niuniuzy.me",
       "status": "nosearch",
-      "latencyMs": 372,
+      "latencyMs": 123,
       "error": null,
-      "sample": "今天好好吃",
-      "failStreak": 7,
+      "sample": "01月01日 26-27赛季NBA常规赛 快船VS骑士",
+      "failStreak": 8,
       "lastOkAt": null,
       "from": [
         "local",
@@ -811,10 +927,10 @@
       "api": "https://sdzyapi.com/api.php/provide/vod",
       "detail": "https://sdzyapi.com",
       "status": "nosearch",
-      "latencyMs": 370,
+      "latencyMs": 98,
       "error": null,
-      "sample": "12月31日 26-27赛季英超第18轮 伊普斯维奇VS切尔西",
-      "failStreak": 7,
+      "sample": "01月01日 26-27赛季NBA常规赛 快船VS骑士",
+      "failStreak": 8,
       "lastOkAt": null,
       "from": [
         "local",
@@ -828,10 +944,10 @@
       "api": "https://suonizy.net/api.php/provide/vod",
       "detail": "https://suonizy.net",
       "status": "nosearch",
-      "latencyMs": 213,
+      "latencyMs": 277,
       "error": null,
-      "sample": "归途2026",
-      "failStreak": 7,
+      "sample": "斗罗大陆2：绝世唐门2023",
+      "failStreak": 8,
       "lastOkAt": null,
       "from": [
         "https://raw.githubusercontent.com/mylazily/ziyuanzhan/main/docs/data/online.json"
@@ -844,10 +960,10 @@
       "api": "https://tyyszyapi.com/api.php/provide/vod",
       "detail": "https://tyyszyapi.com",
       "status": "nosearch",
-      "latencyMs": 205,
+      "latencyMs": 156,
       "error": null,
-      "sample": "固定病因",
-      "failStreak": 7,
+      "sample": "2027第三调解室?",
+      "failStreak": 8,
       "lastOkAt": null,
       "from": [
         "https://raw.githubusercontent.com/mylazily/ziyuanzhan/main/docs/data/online.json"
@@ -860,10 +976,10 @@
       "api": "https://cj.yayazy.net/api.php/provide/vod",
       "detail": "https://cj.yayazy.net",
       "status": "nosearch",
-      "latencyMs": 406,
+      "latencyMs": 109,
       "error": null,
-      "sample": "今天好好吃",
-      "failStreak": 7,
+      "sample": "01月01日 26-27赛季NBA常规赛 湖人VS鹈鹕",
+      "failStreak": 8,
       "lastOkAt": null,
       "from": [
         "local",
@@ -878,10 +994,10 @@
       "api": "https://lovedan.net/api.php/provide/vod",
       "detail": "https://lovedan.net",
       "status": "offline",
-      "latencyMs": 175,
+      "latencyMs": 82,
       "error": "HTTP 403",
       "sample": null,
-      "failStreak": 5,
+      "failStreak": 6,
       "lastOkAt": "2026-12-21T08:11:22.331Z",
       "from": [
         "https://raw.githubusercontent.com/mylazily/ziyuanzhan/main/docs/data/online.json"
@@ -894,10 +1010,10 @@
       "api": "https://aosikazy.com/api.php/provide/vod",
       "detail": "https://aosikazy.com",
       "status": "offline",
-      "latencyMs": 237,
+      "latencyMs": 87,
       "error": "非 JSON：err not serarch",
       "sample": null,
-      "failStreak": 7,
+      "failStreak": 8,
       "lastOkAt": null,
       "from": [
         "https://raw.githubusercontent.com/mylazily/ziyuanzhan/main/docs/data/online.json"
@@ -910,10 +1026,10 @@
       "api": "https://www.kxgav.com/api/json.php",
       "detail": "https://www.kxgav.com",
       "status": "offline",
-      "latencyMs": 277,
+      "latencyMs": 646,
       "error": "HTTP 429",
       "sample": null,
-      "failStreak": 7,
+      "failStreak": 8,
       "lastOkAt": null,
       "from": [
         "https://raw.githubusercontent.com/mylazily/ziyuanzhan/main/docs/data/online.json"
@@ -926,10 +1042,10 @@
       "api": "https://api.apibdzy.com/api.php/provide/vod",
       "detail": "https://api.apibdzy.com",
       "status": "offline",
-      "latencyMs": 171,
+      "latencyMs": 44,
       "error": "HTTP 403",
       "sample": null,
-      "failStreak": 5,
+      "failStreak": 6,
       "lastOkAt": "2026-12-21T08:11:22.331Z",
       "from": [
         "https://raw.githubusercontent.com/mylazily/ziyuanzhan/main/docs/data/online.json"
@@ -942,10 +1058,10 @@
       "api": "https://bhziyuan.com/api.php/provide/vod",
       "detail": "https://bhziyuan.com",
       "status": "offline",
-      "latencyMs": 785,
+      "latencyMs": 792,
       "error": "搜索无结果",
       "sample": null,
-      "failStreak": 7,
+      "failStreak": 8,
       "lastOkAt": null,
       "from": [
         "https://raw.githubusercontent.com/mylazily/ziyuanzhan/main/docs/data/online.json"
@@ -958,10 +1074,10 @@
       "api": "https://dadiapi.com/api.php",
       "detail": "https://dadiapi.com",
       "status": "offline",
-      "latencyMs": 1036,
+      "latencyMs": 883,
       "error": "非 JSON：<?xml version=\"1.0\" encoding=\"UTF-8\"?> <",
       "sample": null,
-      "failStreak": 7,
+      "failStreak": 8,
       "lastOkAt": null,
       "from": [
         "https://raw.githubusercontent.com/mylazily/ziyuanzhan/main/docs/data/online.json"
@@ -974,10 +1090,10 @@
       "api": "https://api.ddapi.cc/api.php/provide/vod",
       "detail": "https://api.ddapi.cc",
       "status": "offline",
-      "latencyMs": 675,
+      "latencyMs": 666,
       "error": "搜索无结果",
       "sample": null,
-      "failStreak": 7,
+      "failStreak": 8,
       "lastOkAt": null,
       "from": [
         "https://raw.githubusercontent.com/mylazily/ziyuanzhan/main/docs/data/online.json"
@@ -990,10 +1106,10 @@
       "api": "https://dbzy.tv/api.php/provide/vod",
       "detail": "https://dbzy.tv",
       "status": "offline",
-      "latencyMs": 98,
+      "latencyMs": 50,
       "error": "ECONNRESET",
       "sample": null,
-      "failStreak": 7,
+      "failStreak": 8,
       "lastOkAt": null,
       "from": [
         "https://raw.githubusercontent.com/mylazily/ziyuanzhan/main/docs/data/online.json"
@@ -1006,10 +1122,10 @@
       "api": "https://api.douapi.cc/api.php/provide/vod",
       "detail": "https://api.douapi.cc",
       "status": "offline",
-      "latencyMs": 541,
+      "latencyMs": 836,
       "error": "搜索无结果",
       "sample": null,
-      "failStreak": 7,
+      "failStreak": 8,
       "lastOkAt": null,
       "from": [
         "https://raw.githubusercontent.com/mylazily/ziyuanzhan/main/docs/data/online.json"
@@ -1022,10 +1138,10 @@
       "api": "https://heiliaozyapi.com/api.php/provide/vod",
       "detail": "https://heiliaozyapi.com",
       "status": "offline",
-      "latencyMs": 1461,
+      "latencyMs": 1442,
       "error": "搜索无结果",
       "sample": null,
-      "failStreak": 7,
+      "failStreak": 8,
       "lastOkAt": null,
       "from": [
         "https://raw.githubusercontent.com/mylazily/ziyuanzhan/main/docs/data/online.json"
@@ -1038,10 +1154,10 @@
       "api": "https://www.jingpinx.com/api.php/provide/vod",
       "detail": "https://www.jingpinx.com",
       "status": "offline",
-      "latencyMs": 1189,
+      "latencyMs": 1402,
       "error": "搜索无结果",
       "sample": null,
-      "failStreak": 7,
+      "failStreak": 8,
       "lastOkAt": null,
       "from": [
         "https://raw.githubusercontent.com/mylazily/ziyuanzhan/main/docs/data/online.json"
@@ -1054,10 +1170,10 @@
       "api": "https://api.maoyanapi.top/api.php/provide/vod",
       "detail": "https://api.maoyanapi.top",
       "status": "offline",
-      "latencyMs": 748,
+      "latencyMs": 570,
       "error": "HTTP 500",
       "sample": null,
-      "failStreak": 7,
+      "failStreak": 8,
       "lastOkAt": null,
       "from": [
         "https://raw.githubusercontent.com/mylazily/ziyuanzhan/main/docs/data/online.json"
@@ -1070,10 +1186,10 @@
       "api": "https://caiji.maotaizy.cc/api.php/provide/vod",
       "detail": "https://caiji.maotaizy.cc",
       "status": "offline",
-      "latencyMs": 2008,
+      "latencyMs": 1660,
       "error": "搜索无结果",
       "sample": null,
-      "failStreak": 7,
+      "failStreak": 8,
       "lastOkAt": null,
       "from": [
         "local"
@@ -1086,10 +1202,10 @@
       "api": "https://mtzy5.com/api.php/provide/vod",
       "detail": "https://mtzy5.com",
       "status": "offline",
-      "latencyMs": 1295,
+      "latencyMs": 1286,
       "error": "搜索无结果",
       "sample": null,
-      "failStreak": 7,
+      "failStreak": 8,
       "lastOkAt": null,
       "from": [
         "https://raw.githubusercontent.com/mylazily/ziyuanzhan/main/docs/data/online.json"
@@ -1102,10 +1218,10 @@
       "api": "https://naixxzy.com/api.php/provide/vod",
       "detail": "https://naixxzy.com",
       "status": "offline",
-      "latencyMs": 937,
+      "latencyMs": 724,
       "error": "非 JSON：err not serarch",
       "sample": null,
-      "failStreak": 7,
+      "failStreak": 8,
       "lastOkAt": null,
       "from": [
         "https://raw.githubusercontent.com/mylazily/ziyuanzhan/main/docs/data/online.json"
@@ -1118,10 +1234,10 @@
       "api": "https://p2100.net/api.php/provide/vod",
       "detail": "https://p2100.net",
       "status": "offline",
-      "latencyMs": 83,
+      "latencyMs": 95,
       "error": "HTTP 403",
       "sample": null,
-      "failStreak": 7,
+      "failStreak": 8,
       "lastOkAt": null,
       "from": [
         "https://raw.githubusercontent.com/mylazily/ziyuanzhan/main/docs/data/online.json"
@@ -1134,10 +1250,10 @@
       "api": "https://www.xxibaozyw.com/api.php/provide/vod",
       "detail": "https://www.xxibaozyw.com",
       "status": "offline",
-      "latencyMs": 685,
-      "error": "非 JSON：<!-- 305651152826 --> <!DOCTYPE html> <h",
+      "latencyMs": 807,
+      "error": "非 JSON：<!-- 126314980164 --> <!DOCTYPE html> <h",
       "sample": null,
-      "failStreak": 7,
+      "failStreak": 8,
       "lastOkAt": null,
       "from": [
         "https://raw.githubusercontent.com/mylazily/ziyuanzhan/main/docs/data/online.json"
@@ -1150,10 +1266,10 @@
       "api": "https://www.xiangjiaozyw.com/api.php/provide/vod",
       "detail": "https://www.xiangjiaozyw.com",
       "status": "offline",
-      "latencyMs": 671,
-      "error": "非 JSON：<!-- 188991745414 --> <!DOCTYPE html> <h",
+      "latencyMs": 967,
+      "error": "非 JSON：<!-- 279588388528 --> <!DOCTYPE html> <h",
       "sample": null,
-      "failStreak": 7,
+      "failStreak": 8,
       "lastOkAt": null,
       "from": [
         "https://raw.githubusercontent.com/mylazily/ziyuanzhan/main/docs/data/online.json"
@@ -1166,10 +1282,10 @@
       "api": "https://www.gdlsp.com/api/json.php",
       "detail": "https://www.gdlsp.com",
       "status": "offline",
-      "latencyMs": 760,
+      "latencyMs": 110,
       "error": "HTTP 429",
       "sample": null,
-      "failStreak": 7,
+      "failStreak": 8,
       "lastOkAt": null,
       "from": [
         "https://raw.githubusercontent.com/mylazily/ziyuanzhan/main/docs/data/online.json"
@@ -1182,10 +1298,10 @@
       "api": "http://cmsyun2.qijiyun.vip/api.php/provide/vod",
       "detail": "http://cmsyun2.qijiyun.vip",
       "status": "offline",
-      "latencyMs": 960,
+      "latencyMs": 620,
       "error": "搜索无结果",
       "sample": null,
-      "failStreak": 7,
+      "failStreak": 8,
       "lastOkAt": null,
       "from": [
         "https://raw.githubusercontent.com/WDXwang/maccms-source-checker/main/output/tvbox.json"
@@ -1198,10 +1314,10 @@
       "api": "https://api.apiyhzy.com/api.php/provide/vod",
       "detail": "https://api.apiyhzy.com",
       "status": "offline",
-      "latencyMs": 327,
+      "latencyMs": 410,
       "error": "HTTP 403",
       "sample": null,
-      "failStreak": 7,
+      "failStreak": 8,
       "lastOkAt": null,
       "from": [
         "local",
@@ -1215,10 +1331,10 @@
       "api": "https://m3u8.apiyhzy.com/api.php/provide/vod",
       "detail": "https://m3u8.apiyhzy.com",
       "status": "offline",
-      "latencyMs": 308,
+      "latencyMs": 229,
       "error": "HTTP 403",
       "sample": null,
-      "failStreak": 7,
+      "failStreak": 8,
       "lastOkAt": null,
       "from": [
         "https://raw.githubusercontent.com/mylazily/ziyuanzhan/main/docs/data/online.json"
@@ -1231,10 +1347,10 @@
       "api": "https://apiyutu.com/api.php/provide/vod",
       "detail": "https://apiyutu.com",
       "status": "offline",
-      "latencyMs": 230,
+      "latencyMs": 8360,
       "error": "搜索无结果",
       "sample": null,
-      "failStreak": 7,
+      "failStreak": 8,
       "lastOkAt": null,
       "from": [
         "https://raw.githubusercontent.com/mylazily/ziyuanzhan/main/docs/data/online.json"
@@ -1247,10 +1363,10 @@
       "api": "https://api.vnzyz.com/api.php/provide/vod",
       "detail": "https://api.vnzyz.com",
       "status": "offline",
-      "latencyMs": 186,
+      "latencyMs": 136,
       "error": "HTTP 429",
       "sample": null,
-      "failStreak": 7,
+      "failStreak": 8,
       "lastOkAt": null,
       "from": [
         "https://raw.githubusercontent.com/mylazily/ziyuanzhan/main/docs/data/online.json"
@@ -1263,10 +1379,10 @@
       "api": "https://ckzy.me/api.php/provide/vod",
       "detail": "https://ckzy.me",
       "status": "offline",
-      "latencyMs": 466,
+      "latencyMs": 326,
       "error": "搜索无结果",
       "sample": null,
-      "failStreak": 7,
+      "failStreak": 8,
       "lastOkAt": null,
       "from": [
         "https://raw.githubusercontent.com/WDXwang/maccms-source-checker/main/output/tvbox.json"
@@ -1279,10 +1395,10 @@
       "api": "https://jkunzyapi.com/api.php/provide/vod",
       "detail": "https://jkunzyapi.com",
       "status": "offline",
-      "latencyMs": 994,
+      "latencyMs": 93,
       "error": "搜索无结果",
       "sample": null,
-      "failStreak": 7,
+      "failStreak": 8,
       "lastOkAt": null,
       "from": [
         "https://raw.githubusercontent.com/mylazily/ziyuanzhan/main/docs/data/online.json"
@@ -1295,10 +1411,10 @@
       "api": "https://www.xrbsp.com/api/json.php",
       "detail": "https://www.xrbsp.com",
       "status": "offline",
-      "latencyMs": 823,
+      "latencyMs": 185,
       "error": "HTTP 429",
       "sample": null,
-      "failStreak": 7,
+      "failStreak": 8,
       "lastOkAt": null,
       "from": [
         "https://raw.githubusercontent.com/mylazily/ziyuanzhan/main/docs/data/online.json"
